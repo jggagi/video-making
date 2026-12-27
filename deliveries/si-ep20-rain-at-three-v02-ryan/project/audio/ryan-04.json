@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "ryan",
+    "seed": 212,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "昨天，女儿用一张旧车票，折了条小红船。",
+    "instruct": "你是三十五岁的年轻爸爸，用标准普通话和朋友讲昨天带女儿出去玩的事。清亮温暖的青年男声，语气亲切，偶尔带一点笑意。中等语速，发音松弛，轻声说话，停顿自然，像聊天一样。"
+  },
+  "sha256": "66180084e4a30eb6078d2d9d780d0a11f5461bc2636684d15d14ea137ee3d24f",
+  "samples": 138240,
+  "sample_rate": 24000,
+  "duration": 5.76,
+  "elapsed": 4.079888105392456
+}

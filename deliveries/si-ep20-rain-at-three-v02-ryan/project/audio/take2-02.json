@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "ryan",
+    "seed": 483,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "那时，末班车已经到站。卖菜的人，还没出门。",
+    "instruct": "你是三十五岁的年轻爸爸，用标准普通话和朋友讲昨天带女儿出去玩的事。清亮温暖的青年男声，语气亲切，偶尔带一点笑意。中等语速，发音松弛，轻声说话，停顿自然，像聊天一样。"
+  },
+  "sha256": "00aa0c3c8ecf8b62239391cff62be21515e4f22c661f51fd29d10fdce13db6ab",
+  "samples": 153600,
+  "sample_rate": 24000,
+  "duration": 6.4,
+  "elapsed": 6.08923077583313
+}

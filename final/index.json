@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "generated_by": "scripts/build-final-library.py",
-  "total_files": 65,
-  "logical_bytes": 9749096861,
+  "total_files": 66,
+  "logical_bytes": 10069287323,
   "files": [
     {
       "source_path": "out/extended/兰亭集序-展厅增强版-1080p.mp4",
@@ -916,6 +916,21 @@
       "backup_release_tag": "final-si-ep20-rain-at-three-5274b9054751",
       "backup_release_url": "https://github.com/jggagi/video-making/releases/tag/final-si-ep20-rain-at-three-5274b9054751",
       "backup_download_url": "https://github.com/jggagi/video-making/releases/download/final-si-ep20-rain-at-three-5274b9054751/final--si-ep20-rain-at-three--deliveries--si-ep20-rain-at-three-----si-ep20-rain-at-three-xiaohongshu-120s-portrait--e6673f0a7488.mp4",
+      "materialization": "APFS clonefile for new files; existing independent matches are retained",
+      "verification": "SHA-256 matches archive catalog; stable stat and inode checks passed"
+    },
+    {
+      "source_path": "deliveries/si-ep20-rain-at-three-v02-ryan/小红书/si-ep20-rain-at-three-v02-ryan-xiaohongshu-120s-portrait.mp4",
+      "final_path": "final/si-ep20-rain-at-three-v02-ryan/小红书/si-ep20-rain-at-three-v02-ryan-xiaohongshu-120s-portrait.mp4",
+      "work_id": "si-ep20-rain-at-three-v02-ryan",
+      "title": "凌晨三点的雨 · Ryan 版",
+      "platform": "小红书",
+      "bytes": 320190462,
+      "sha256": "12fecbf7d8eff3375ebb36bc98d7946876cad1082cdd79dcdf6536b96eff0196",
+      "download_url": "https://github.com/jggagi/video-making/releases/download/film-si-ep20-rain-at-three-v02-ryan-7175ffbb9489/si-ep20-rain-at-three-v02-ryan--deliveries--si-ep20-rain-at-three-v02-ryan-----si-ep20-rain-at-three-v02-ryan-xiaohongshu-120s-portrait--12fecbf7d8ef.mp4",
+      "backup_release_tag": "final-si-ep20-rain-at-three-v02-ryan-7175ffbb9489",
+      "backup_release_url": "https://github.com/jggagi/video-making/releases/tag/final-si-ep20-rain-at-three-v02-ryan-7175ffbb9489",
+      "backup_download_url": "https://github.com/jggagi/video-making/releases/download/final-si-ep20-rain-at-three-v02-ryan-7175ffbb9489/final--si-ep20-rain-at-three-v02-ryan--deliveries--si-ep20-rain-at-three-v02-ryan-----si-ep20-rain-at-three-v02-ryan-xiaohongshu-120s-portrait--12fecbf7d8ef.mp4",
       "materialization": "APFS clonefile for new files; existing independent matches are retained",
       "verification": "SHA-256 matches archive catalog; stable stat and inode checks passed"
     },

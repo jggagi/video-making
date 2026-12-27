@@ -1,0 +1,432 @@
+{
+  "fps": 60,
+  "frames": 7200,
+  "beats": [
+    {
+      "id": 0,
+      "source": "audio/ryan-00.wav",
+      "startFrame": 7,
+      "endFrame": 198,
+      "trimStartSamples": 1440,
+      "samples": 152160,
+      "text": "我女儿七岁了。她没淋过雨。"
+    },
+    {
+      "id": 1,
+      "source": "audio/ryan-01.wav",
+      "startFrame": 274,
+      "endFrame": 708,
+      "trimStartSamples": 1920,
+      "samples": 346560,
+      "text": "自从这座城，把天气交给了人工智能，雨就只在凌晨三点下。"
+    },
+    {
+      "id": 2,
+      "source": "audio/take2-02.wav",
+      "startFrame": 810,
+      "endFrame": 1164,
+      "trimStartSamples": 1920,
+      "samples": 282720,
+      "text": "那时，末班车已经到站。卖菜的人，还没出门。"
+    },
+    {
+      "id": 3,
+      "source": "audio/ryan-03.wav",
+      "startFrame": 1236,
+      "endFrame": 1517,
+      "trimStartSamples": 1920,
+      "samples": 224640,
+      "text": "七年来，没一个人，因为下雨迟到。"
+    },
+    {
+      "id": 4,
+      "source": "audio/ryan-04.wav",
+      "startFrame": 1560,
+      "endFrame": 1887,
+      "trimStartSamples": 1440,
+      "samples": 261120,
+      "text": "昨天，女儿用一张旧车票，折了条小红船。"
+    },
+    {
+      "id": 5,
+      "source": "audio/take2-05.wav",
+      "startFrame": 1926,
+      "endFrame": 2201,
+      "trimStartSamples": 1920,
+      "samples": 219360,
+      "text": "她问我，爸爸，你小时候，在哪儿放船？"
+    },
+    {
+      "id": 6,
+      "source": "audio/take2-06.wav",
+      "startFrame": 2280,
+      "endFrame": 2447,
+      "trimStartSamples": 1440,
+      "samples": 132960,
+      "text": "我给她接了满满一盆水。"
+    },
+    {
+      "id": 7,
+      "source": "audio/ryan-07.wav",
+      "startFrame": 2497,
+      "endFrame": 2701,
+      "trimStartSamples": 1440,
+      "samples": 163200,
+      "text": "小船刚一出发，就撞在了盆边。"
+    },
+    {
+      "id": 8,
+      "source": "audio/ryan-08.wav",
+      "startFrame": 2776,
+      "endFrame": 3168,
+      "trimStartSamples": 1440,
+      "samples": 312960,
+      "text": "她抬头看着我。爸爸，你小时候的河，也只有这么大吗？"
+    },
+    {
+      "id": 9,
+      "source": "audio/ryan-09.wav",
+      "startFrame": 3262,
+      "endFrame": 3543,
+      "trimStartSamples": 1920,
+      "samples": 224640,
+      "text": "那天夜里，我把闹钟，拨到了两点五十九分。"
+    },
+    {
+      "id": 10,
+      "source": "audio/ryan-10.wav",
+      "startFrame": 3680,
+      "endFrame": 3910,
+      "trimStartSamples": 1440,
+      "samples": 183360,
+      "text": "我们光着脚，在巷口等了一分钟。"
+    },
+    {
+      "id": 11,
+      "source": "audio/ryan-11.wav",
+      "startFrame": 3977,
+      "endFrame": 4246,
+      "trimStartSamples": 2400,
+      "samples": 214560,
+      "text": "第一滴雨，落在她摊开的手心里。"
+    },
+    {
+      "id": 12,
+      "source": "audio/ryan-12.wav",
+      "startFrame": 4332,
+      "endFrame": 4546,
+      "trimStartSamples": 1440,
+      "samples": 170880,
+      "text": "接着，整条街，都是她的河。"
+    },
+    {
+      "id": 13,
+      "source": "audio/ryan-13.wav",
+      "startFrame": 4643,
+      "endFrame": 4872,
+      "trimStartSamples": 1440,
+      "samples": 182880,
+      "text": "小红船绕过我的脚，拐进了巷子。"
+    },
+    {
+      "id": 14,
+      "source": "audio/ryan-14.wav",
+      "startFrame": 4961,
+      "endFrame": 5199,
+      "trimStartSamples": 1440,
+      "samples": 190080,
+      "text": "她追着船跑。我追着她跑。"
+    },
+    {
+      "id": 15,
+      "source": "audio/ryan-15.wav",
+      "startFrame": 5273,
+      "endFrame": 5462,
+      "trimStartSamples": 1920,
+      "samples": 150720,
+      "text": "拐过街角，我们俩都停住了。"
+    },
+    {
+      "id": 16,
+      "source": "audio/ryan-16.wav",
+      "startFrame": 5514,
+      "endFrame": 5860,
+      "trimStartSamples": 1440,
+      "samples": 276480,
+      "text": "水面上，一条，两条，十几条小船。"
+    },
+    {
+      "id": 17,
+      "source": "audio/take2-17.wav",
+      "startFrame": 5878,
+      "endFrame": 6192,
+      "trimStartSamples": 1440,
+      "samples": 251040,
+      "text": "原来，整条街的爸爸，都偷偷调了闹钟。"
+    },
+    {
+      "id": 18,
+      "source": "audio/ryan-18.wav",
+      "startFrame": 6212,
+      "endFrame": 6390,
+      "trimStartSamples": 1440,
+      "samples": 142080,
+      "text": "天亮以后，城市发来一份问卷。"
+    },
+    {
+      "id": 19,
+      "source": "audio/ryan-19.wav",
+      "startFrame": 6433,
+      "endFrame": 6580,
+      "trimStartSamples": 1440,
+      "samples": 117600,
+      "text": "昨夜的雨，耽误您了吗？"
+    },
+    {
+      "id": 20,
+      "source": "audio/ryan-20.wav",
+      "startFrame": 6612,
+      "endFrame": 6721,
+      "trimStartSamples": 1920,
+      "samples": 86880,
+      "text": "我选了，有。"
+    },
+    {
+      "id": 21,
+      "source": "audio/ryan-21.wav",
+      "startFrame": 6763,
+      "endFrame": 6917,
+      "trimStartSamples": 3360,
+      "samples": 122880,
+      "text": "它又问，耽误了多久？"
+    },
+    {
+      "id": 22,
+      "source": "audio/ryan-22.wav",
+      "startFrame": 6956,
+      "endFrame": 7151,
+      "trimStartSamples": 1440,
+      "samples": 155520,
+      "text": "我写下两个字。七年。"
+    }
+  ],
+  "captions": [
+    {
+      "startFrame": 7,
+      "endFrame": 117,
+      "text": "我女儿七岁了"
+    },
+    {
+      "startFrame": 117,
+      "endFrame": 225,
+      "text": "她没淋过雨"
+    },
+    {
+      "startFrame": 282,
+      "endFrame": 386,
+      "text": "自从这座城"
+    },
+    {
+      "startFrame": 386,
+      "endFrame": 583,
+      "text": "把天气交给了人工智能"
+    },
+    {
+      "startFrame": 583,
+      "endFrame": 770,
+      "text": "雨就只在凌晨三点下"
+    },
+    {
+      "startFrame": 810,
+      "endFrame": 1009,
+      "text": "那时，末班车已经到站"
+    },
+    {
+      "startFrame": 1009,
+      "endFrame": 1206,
+      "text": "卖菜的人，还没出门"
+    },
+    {
+      "startFrame": 1242,
+      "endFrame": 1399,
+      "text": "七年来，没一个人"
+    },
+    {
+      "startFrame": 1399,
+      "endFrame": 1519,
+      "text": "因为下雨迟到"
+    },
+    {
+      "startFrame": 1566,
+      "endFrame": 1762,
+      "text": "昨天，女儿用一张旧车票"
+    },
+    {
+      "startFrame": 1762,
+      "endFrame": 1881,
+      "text": "折了条小红船"
+    },
+    {
+      "startFrame": 1926,
+      "endFrame": 2125,
+      "text": "她问我，爸爸，你小时候"
+    },
+    {
+      "startFrame": 2125,
+      "endFrame": 2239,
+      "text": "在哪儿放船？"
+    },
+    {
+      "startFrame": 2280,
+      "endFrame": 2461,
+      "text": "我给她接了满满一盆水"
+    },
+    {
+      "startFrame": 2508,
+      "endFrame": 2603,
+      "text": "小船刚一出发"
+    },
+    {
+      "startFrame": 2603,
+      "endFrame": 2703,
+      "text": "就撞在了盆边"
+    },
+    {
+      "startFrame": 2778,
+      "endFrame": 2887,
+      "text": "她抬头看着我"
+    },
+    {
+      "startFrame": 2887,
+      "endFrame": 3049,
+      "text": "爸爸，你小时候的河"
+    },
+    {
+      "startFrame": 3049,
+      "endFrame": 3184,
+      "text": "也只有这么大吗？"
+    },
+    {
+      "startFrame": 3270,
+      "endFrame": 3415,
+      "text": "那天夜里，我把闹钟"
+    },
+    {
+      "startFrame": 3415,
+      "endFrame": 3560,
+      "text": "拨到了两点五十九分"
+    },
+    {
+      "startFrame": 3690,
+      "endFrame": 3770,
+      "text": "我们光着脚"
+    },
+    {
+      "startFrame": 3770,
+      "endFrame": 3904,
+      "text": "在巷口等了一分钟"
+    },
+    {
+      "startFrame": 3978,
+      "endFrame": 4070,
+      "text": "第一滴雨"
+    },
+    {
+      "startFrame": 4070,
+      "endFrame": 4240,
+      "text": "落在她摊开的手心里"
+    },
+    {
+      "startFrame": 4332,
+      "endFrame": 4463,
+      "text": "接着，整条街"
+    },
+    {
+      "startFrame": 4463,
+      "endFrame": 4589,
+      "text": "都是她的河"
+    },
+    {
+      "startFrame": 4632,
+      "endFrame": 4807,
+      "text": "小红船绕过我的脚"
+    },
+    {
+      "startFrame": 4807,
+      "endFrame": 4927,
+      "text": "拐进了巷子"
+    },
+    {
+      "startFrame": 4956,
+      "endFrame": 5087,
+      "text": "她追着船跑"
+    },
+    {
+      "startFrame": 5087,
+      "endFrame": 5232,
+      "text": "我追着她跑"
+    },
+    {
+      "startFrame": 5274,
+      "endFrame": 5479,
+      "text": "拐过街角，我们俩都停住了"
+    },
+    {
+      "startFrame": 5520,
+      "endFrame": 5723,
+      "text": "水面上，一条，两条"
+    },
+    {
+      "startFrame": 5723,
+      "endFrame": 5854,
+      "text": "十几条小船"
+    },
+    {
+      "startFrame": 5880,
+      "endFrame": 6047,
+      "text": "原来，整条街的爸爸"
+    },
+    {
+      "startFrame": 6047,
+      "endFrame": 6185,
+      "text": "都偷偷调了闹钟"
+    },
+    {
+      "startFrame": 6216,
+      "endFrame": 6283,
+      "text": "天亮以后"
+    },
+    {
+      "startFrame": 6283,
+      "endFrame": 6416,
+      "text": "城市发来一份问卷"
+    },
+    {
+      "startFrame": 6435,
+      "endFrame": 6587,
+      "text": "昨夜的雨，耽误您了吗？"
+    },
+    {
+      "startFrame": 6612,
+      "endFrame": 6735,
+      "text": "我选了，有"
+    },
+    {
+      "startFrame": 6759,
+      "endFrame": 6939,
+      "text": "它又问，耽误了多久？"
+    },
+    {
+      "startFrame": 6960,
+      "endFrame": 7084,
+      "text": "我写下两个字"
+    },
+    {
+      "startFrame": 7084,
+      "endFrame": 7159,
+      "text": "七年"
+    }
+  ],
+  "spoken_characters": 293,
+  "active_seconds": 73.52
+}

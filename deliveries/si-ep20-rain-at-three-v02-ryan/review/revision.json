@@ -1,0 +1,24 @@
+{
+  "original_sha256": "e6673f0a7488138ff5c16b445554390af42e68d446966e487b828232534e4e58",
+  "video_stream_hash": "SHA256=c106657aa2e6878354165b31dd303503059b2bd50d4c83343afb4c11014f64d0",
+  "identical_video_bitstream": true,
+  "identical_srt": true,
+  "voice": "ryan",
+  "voice_selected_by_user": true,
+  "unchanged_audition_sources": [
+    0,
+    8,
+    22
+  ],
+  "second_take_ids": [
+    2,
+    5,
+    6,
+    17
+  ],
+  "selected_clips": 23,
+  "individual_clip_ids_zero_based": true,
+  "automatic_transcription": false,
+  "mobile_listening": "not_run",
+  "human_final_listening": "not_run"
+}

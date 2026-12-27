@@ -1,0 +1,23 @@
+{
+  "master": "6e89541b4550592e723e8a63615bac48184bffea08e67dd940876a923b0000cc",
+  "aac_decode_samples_per_channel": 5760000,
+  "encoded_integrated_LUFS": "-16.03",
+  "encoded_true_peak_dBTP": "-1.59",
+  "sync_seconds_lag_samples_correlation": [
+    [
+      1,
+      0,
+      0.999779
+    ],
+    [
+      56,
+      0,
+      0.999976
+    ],
+    [
+      115,
+      0,
+      0.999766
+    ]
+  ]
+}

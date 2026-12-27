@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "ryan",
+    "seed": 220,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "接着，整条街，都是她的河。",
+    "instruct": "你是三十五岁的年轻爸爸，用标准普通话和朋友讲昨天带女儿出去玩的事。清亮温暖的青年男声，语气亲切，偶尔带一点笑意。中等语速，发音松弛，轻声说话，停顿自然，像聊天一样。"
+  },
+  "sha256": "52dced13769d05896db32faeac3256360b5af251308aff833a3e3bbd537f21f6",
+  "samples": 99840,
+  "sample_rate": 24000,
+  "duration": 4.16,
+  "elapsed": 3.072835922241211
+}

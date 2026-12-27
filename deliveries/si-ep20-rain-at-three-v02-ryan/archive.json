@@ -1,0 +1,38 @@
+{
+  "id": "si-ep20-rain-at-three-v02-ryan",
+  "title": "凌晨三点的雨 · Ryan 版",
+  "release_tag": "film-si-ep20-rain-at-three-v02-ryan-7175ffbb9489",
+  "historical": false,
+  "duration_seconds": 120,
+  "project_path": "deliveries/si-ep20-rain-at-three-v02-ryan/project",
+  "delivery_directory": "deliveries/si-ep20-rain-at-three-v02-ryan",
+  "final_output_paths": {
+    "小红书": "deliveries/si-ep20-rain-at-three-v02-ryan/小红书/si-ep20-rain-at-three-v02-ryan-xiaohongshu-120s-portrait.mp4"
+  },
+  "final_output_dimensions": {
+    "小红书": [
+      2160,
+      3840
+    ]
+  },
+  "assets": [
+    {
+      "path": "deliveries/si-ep20-rain-at-three-v02-ryan/小红书/si-ep20-rain-at-three-v02-ryan-xiaohongshu-120s-portrait.mp4",
+      "name": "si-ep20-rain-at-three-v02-ryan--deliveries--si-ep20-rain-at-three-v02-ryan-----si-ep20-rain-at-three-v02-ryan-xiaohongshu-120s-portrait--12fecbf7d8ef.mp4",
+      "bytes": 320190462,
+      "sha256": "12fecbf7d8eff3375ebb36bc98d7946876cad1082cdd79dcdf6536b96eff0196",
+      "kind": "video",
+      "platform": "小红书",
+      "measurements": {
+        "width": 2160,
+        "height": 3840,
+        "fps": "60/1",
+        "frames": "7200",
+        "video_duration_seconds": 120.0,
+        "container_duration_seconds": 120.0
+      },
+      "download_url": "https://github.com/jggagi/video-making/releases/download/film-si-ep20-rain-at-three-v02-ryan-7175ffbb9489/si-ep20-rain-at-three-v02-ryan--deliveries--si-ep20-rain-at-three-v02-ryan-----si-ep20-rain-at-three-v02-ryan-xiaohongshu-120s-portrait--12fecbf7d8ef.mp4"
+    }
+  ],
+  "generated_by": "scripts/build-archive-catalog.py"
+}

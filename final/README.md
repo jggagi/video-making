@@ -180,6 +180,10 @@ python3 scripts/fetch-archive-assets.py --root . --catalog final/backup-catalog.
 
 - [小红书 · si-ep20-rain-at-three-xiaohongshu-120s-portrait.mp4](si-ep20-rain-at-three/%E5%B0%8F%E7%BA%A2%E4%B9%A6/si-ep20-rain-at-three-xiaohongshu-120s-portrait.mp4) · [GitHub final 备份](https://github.com/jggagi/video-making/releases/download/final-si-ep20-rain-at-three-5274b9054751/final--si-ep20-rain-at-three--deliveries--si-ep20-rain-at-three-----si-ep20-rain-at-three-xiaohongshu-120s-portrait--e6673f0a7488.mp4) · [原归档](https://github.com/jggagi/video-making/releases/download/film-si-ep20-rain-at-three-5274b9054751/si-ep20-rain-at-three--deliveries--si-ep20-rain-at-three-----si-ep20-rain-at-three-xiaohongshu-120s-portrait--e6673f0a7488.mp4)
 
+## 凌晨三点的雨 · Ryan 版 (`si-ep20-rain-at-three-v02-ryan`)
+
+- [小红书 · si-ep20-rain-at-three-v02-ryan-xiaohongshu-120s-portrait.mp4](si-ep20-rain-at-three-v02-ryan/%E5%B0%8F%E7%BA%A2%E4%B9%A6/si-ep20-rain-at-three-v02-ryan-xiaohongshu-120s-portrait.mp4) · [GitHub final 备份](https://github.com/jggagi/video-making/releases/download/final-si-ep20-rain-at-three-v02-ryan-7175ffbb9489/final--si-ep20-rain-at-three-v02-ryan--deliveries--si-ep20-rain-at-three-v02-ryan-----si-ep20-rain-at-three-v02-ryan-xiaohongshu-120s-portrait--12fecbf7d8ef.mp4) · [原归档](https://github.com/jggagi/video-making/releases/download/film-si-ep20-rain-at-three-v02-ryan-7175ffbb9489/si-ep20-rain-at-three-v02-ryan--deliveries--si-ep20-rain-at-three-v02-ryan-----si-ep20-rain-at-three-v02-ryan-xiaohongshu-120s-portrait--12fecbf7d8ef.mp4)
+
 ## 一眼万年 (`si-eternity`)
 
 - [B站 · one-blink-ten-millennia-v3.mp4](%E4%B8%80%E7%9C%BC%E4%B8%87%E5%B9%B4/B%E7%AB%99/one-blink-ten-millennia-v3.mp4) · [GitHub final 备份](https://github.com/jggagi/video-making/releases/download/final-si-eternity-66d480b1c859/final--si-eternity--si-eternity--out--one-blink-ten-millennia-v3--4ef2326bf22b.mp4) · [原归档](https://github.com/jggagi/video-making/releases/download/archive-si-eternity-v1/si-eternity--si-eternity--out--one-blink-ten-millennia-v3--4ef2326bf22b.mp4)

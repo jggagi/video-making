@@ -1,0 +1,26 @@
+{
+  "video_sha256": "12fecbf7d8eff3375ebb36bc98d7946876cad1082cdd79dcdf6536b96eff0196",
+  "cover_sha256": "5bc7a0894eb91e03fcfbf48796e9187936f1fb4e1dfdae4c14c93232d6d3b02d",
+  "opening": {
+    "decision": "reviewed",
+    "evidence": "0–3 秒。黄衣女孩站在雨里，字幕却说她从未淋过雨。先给雨夜的结果，再回到天气计划。"
+  },
+  "thumbnail": {
+    "decision": "reviewed",
+    "evidence": "按 160 与 360 像素宽预览。头版遮住父亲，已下移人物并缩小标题，暖黄衣与红船在靛蓝背景中可分辨。真机和平台裁切仍待用户确认。"
+  },
+  "narration": {
+    "decision": "reviewed",
+    "evidence": "按选定的 Ryan 音色完整复听 23 段混音。保留试音的开场、女儿发问和末句原声，调整停顿。未变调、未变速。活动时长按处理后 10 ms 能量窗估算。用户选定声线，尚未人工验收整片。",
+    "spoken_characters": 293,
+    "active_seconds": 73.52
+  },
+  "memory": {
+    "decision": "reviewed",
+    "evidence": "创作预期为巷口漫出的一群纸船与最后的“七年”。模型观察，未取得观众回忆反馈。"
+  },
+  "series": {
+    "decision": "reviewed",
+    "evidence": "对照 EP18 人影和 EP19 倒悬人像，保留主体选择的主题。改成城市、父女和日常实物推进，去掉常驻英文仪表，结局由问卷承载。 本次仅换旁白，保留首版原画与烧录字幕。"
+  }
+}

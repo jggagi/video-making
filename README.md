@@ -5,7 +5,7 @@
 
 - [小红书剧本短片 Skill](skills/xiaohongshu-video/SKILL.md)：按 Q 于 2026-10-22 的要求，新作默认只制作 **小红书 2160×3840 原生竖屏 4K、120 秒**；封面、标题、首句与前三秒围绕同一情绪钩子设计，以小红书传播为创作目标。其他平台须另有明确要求。
 - [手动发布包与离线复盘](skills/xiaohongshu-video/references/manual-publication.md)由 `xiaohongshu-video` 统一处理。[旧入口](skills/xiaohongshu-publish/SKILL.md)只做兼容。用户手动完成全部小红书操作，Agent 不登录、不访问后台（包括只读）、不发布或重试。仅在本地分析用户提供的截图或导出，私有数据不进入 Git 或 Release。
-- [本地旁白](skills/voiceover/references/local-qwen.md)使用 Qwen3-TTS 1.7B 的 MLX 8 位版本。可参考 [EP20《凌晨三点的雨》](deliveries/si-ep20-rain-at-three/project/README.md)的离线合成、分句和混音工程。
+- [本地旁白](skills/voiceover/references/local-qwen.md)使用 Qwen3-TTS 1.7B 的 MLX 8 位版本。可参考 [EP20《凌晨三点的雨》Ryan 版](deliveries/si-ep20-rain-at-three-v02-ryan/project/README.md)的离线合成、分句和混音工程。
 - [短片创作复核](skills/xiaohongshu-video/references/creative-review.md)覆盖前三秒冲突、手机封面、旁白节奏、记忆画面和系列重复度。新建小红书作品会生成复核表，历史作品保持原记录。
 - [全部成片与工程下载](https://github.com/jggagi/video-making/releases)：每部作品独立 Release，包含完整成片、历史版本、样片与工程 ZIP。
 - [final 成片与备份目录](final/README.md)：本地保留全部正式成片，GitHub专用 `final-*` Releases 保存对应实际视频；按作品、版本和平台整理，排除样片、草稿和工程 ZIP。

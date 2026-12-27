@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "ryan",
+    "seed": 217,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "那天夜里，我把闹钟，拨到了两点五十九分。",
+    "instruct": "你是三十五岁的年轻爸爸，用标准普通话和朋友讲昨天带女儿出去玩的事。清亮温暖的青年男声，语气亲切，偶尔带一点笑意。中等语速，发音松弛，轻声说话，停顿自然，像聊天一样。"
+  },
+  "sha256": "7550be5c3c20b8788e08b4da2d61b9ff2538e87177a7cff6092005d6bdf0d53e",
+  "samples": 126720,
+  "sample_rate": 24000,
+  "duration": 5.28,
+  "elapsed": 4.001318693161011
+}

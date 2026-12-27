@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "ryan",
+    "seed": 219,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "第一滴雨，落在她摊开的手心里。",
+    "instruct": "你是三十五岁的年轻爸爸，用标准普通话和朋友讲昨天带女儿出去玩的事。清亮温暖的青年男声，语气亲切，偶尔带一点笑意。中等语速，发音松弛，轻声说话，停顿自然，像聊天一样。"
+  },
+  "sha256": "3bd0acb751481f7e6a2ec3447dbcecf8cdf5e3df7d3e8e2793d0659c165d4b67",
+  "samples": 120960,
+  "sample_rate": 24000,
+  "duration": 5.04,
+  "elapsed": 3.958759307861328
+}

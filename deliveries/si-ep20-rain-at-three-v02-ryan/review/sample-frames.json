@@ -1,0 +1,53 @@
+{
+  "source": "si-ep20-rain-at-three-v02-ryan-xiaohongshu-120s-portrait.mp4",
+  "layout": "4x3, left to right, top to bottom",
+  "zero_based_frames": [
+    0,
+    60,
+    180,
+    318,
+    468,
+    690,
+    895,
+    1045,
+    1360,
+    1670,
+    1820,
+    2100,
+    2450,
+    2600,
+    2830,
+    2980,
+    3340,
+    3490,
+    3780,
+    4075,
+    4490,
+    4780,
+    4930,
+    5070,
+    5220,
+    5480,
+    5620,
+    5770,
+    6060,
+    6330,
+    6480,
+    6682,
+    6884,
+    6990,
+    7110,
+    7199
+  ],
+  "native_detail": {
+    "frame": 900,
+    "crop_xywh": [
+      540,
+      290,
+      740,
+      640
+    ]
+  },
+  "provenance": "Inherited from the first cut after verifying identical H.264 stream SHA-256.",
+  "video_stream_hash": "SHA256=c106657aa2e6878354165b31dd303503059b2bd50d4c83343afb4c11014f64d0"
+}

@@ -1286,6 +1286,30 @@
       ]
     },
     {
+      "id": "si-ep20-rain-at-three-v02-ryan",
+      "title": "Final 成片备份 · 凌晨三点的雨 · Ryan 版",
+      "release_tag": "final-si-ep20-rain-at-three-v02-ryan-7175ffbb9489",
+      "assets": [
+        {
+          "path": "final/si-ep20-rain-at-three-v02-ryan/小红书/si-ep20-rain-at-three-v02-ryan-xiaohongshu-120s-portrait.mp4",
+          "name": "final--si-ep20-rain-at-three-v02-ryan--deliveries--si-ep20-rain-at-three-v02-ryan-----si-ep20-rain-at-three-v02-ryan-xiaohongshu-120s-portrait--12fecbf7d8ef.mp4",
+          "bytes": 320190462,
+          "sha256": "12fecbf7d8eff3375ebb36bc98d7946876cad1082cdd79dcdf6536b96eff0196",
+          "kind": "video",
+          "platform": "小红书",
+          "measurements": {
+            "width": 2160,
+            "height": 3840,
+            "fps": "60/1",
+            "frames": "7200",
+            "video_duration_seconds": 120.0,
+            "container_duration_seconds": 120.0
+          },
+          "download_url": "https://github.com/jggagi/video-making/releases/download/final-si-ep20-rain-at-three-v02-ryan-7175ffbb9489/final--si-ep20-rain-at-three-v02-ryan--deliveries--si-ep20-rain-at-three-v02-ryan-----si-ep20-rain-at-three-v02-ryan-xiaohongshu-120s-portrait--12fecbf7d8ef.mp4"
+        }
+      ]
+    },
+    {
       "id": "si-eternity",
       "title": "Final 成片备份 · 一眼万年",
       "release_tag": "final-si-eternity-66d480b1c859",

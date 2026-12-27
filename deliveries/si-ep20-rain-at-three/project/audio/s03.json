@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "uncle_fu",
+    "seed": 211,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "七年来，没一个人，因为下雨迟到。",
+    "instruct": "用自然的普通话，像父亲轻声回忆一个雨夜。温暖，平静，略带感慨，正常语速，停顿自然，不要播音腔。"
+  },
+  "sha256": "8d2469e743ab4876b9be8e941a8b04f25fd4349ebeccd1272f17690a065d16bf",
+  "samples": 105600,
+  "sample_rate": 24000,
+  "duration": 4.4,
+  "elapsed": 3.078138828277588
+}

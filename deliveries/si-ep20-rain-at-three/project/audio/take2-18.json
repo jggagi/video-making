@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "uncle_fu",
+    "seed": 358,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "天亮以后，城市发来一份问卷。",
+    "instruct": "用自然的普通话，像父亲轻声回忆一个雨夜。温暖，平静，略带感慨，正常语速，停顿自然，不要播音腔。"
+  },
+  "sha256": "5106d8b61dce7220a9f9afadde9db2ac221c38ef4a4ead5806d1da814c0c8547",
+  "samples": 74880,
+  "sample_rate": 24000,
+  "duration": 3.12,
+  "elapsed": 1.9699389934539795
+}

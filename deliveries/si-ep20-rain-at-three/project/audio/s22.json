@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "uncle_fu",
+    "seed": 230,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "我写下两个字。七年。",
+    "instruct": "用自然的普通话，像父亲轻声回忆一个雨夜。温暖，平静，略带感慨，正常语速，停顿自然，不要播音腔。"
+  },
+  "sha256": "de9fb92b88e266bdf26a4d2fd8f6481267ddec005546d8dc199845499ccec126",
+  "samples": 74880,
+  "sample_rate": 24000,
+  "duration": 3.12,
+  "elapsed": 1.9840178489685059
+}

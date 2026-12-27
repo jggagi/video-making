@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "uncle_fu",
+    "seed": 350,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "我们光着脚，在巷口等了一分钟。",
+    "instruct": "用自然的普通话，像父亲轻声回忆一个雨夜。温暖，平静，略带感慨，正常语速，停顿自然，不要播音腔。"
+  },
+  "sha256": "e0710190b0eddbdfc8454d18f8e6bef7e98e4d39e65ad07e817bc924cb1e35a4",
+  "samples": 80640,
+  "sample_rate": 24000,
+  "duration": 3.36,
+  "elapsed": 2.3210220336914062
+}

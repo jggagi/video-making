@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "generated_by": "scripts/build-final-library.py",
-  "total_files": 64,
-  "logical_bytes": 9428913531,
+  "total_files": 65,
+  "logical_bytes": 9749096861,
   "files": [
     {
       "source_path": "out/extended/兰亭集序-展厅增强版-1080p.mp4",
@@ -901,6 +901,21 @@
       "backup_release_tag": "final-si-ep19-proxy-romance-fe2f525675d6",
       "backup_release_url": "https://github.com/jggagi/video-making/releases/tag/final-si-ep19-proxy-romance-fe2f525675d6",
       "backup_download_url": "https://github.com/jggagi/video-making/releases/download/final-si-ep19-proxy-romance-fe2f525675d6/final--si-ep19-proxy-romance--deliveries--si-ep19-proxy-romance-----si-ep19-proxy-romance-xiaohongshu-90s-portrait--5bc9d8fe30c4.mp4",
+      "materialization": "APFS clonefile for new files; existing independent matches are retained",
+      "verification": "SHA-256 matches archive catalog; stable stat and inode checks passed"
+    },
+    {
+      "source_path": "deliveries/si-ep20-rain-at-three/小红书/si-ep20-rain-at-three-xiaohongshu-120s-portrait.mp4",
+      "final_path": "final/si-ep20-rain-at-three/小红书/si-ep20-rain-at-three-xiaohongshu-120s-portrait.mp4",
+      "work_id": "si-ep20-rain-at-three",
+      "title": "凌晨三点的雨",
+      "platform": "小红书",
+      "bytes": 320183330,
+      "sha256": "e6673f0a7488138ff5c16b445554390af42e68d446966e487b828232534e4e58",
+      "download_url": "https://github.com/jggagi/video-making/releases/download/film-si-ep20-rain-at-three-5274b9054751/si-ep20-rain-at-three--deliveries--si-ep20-rain-at-three-----si-ep20-rain-at-three-xiaohongshu-120s-portrait--e6673f0a7488.mp4",
+      "backup_release_tag": "final-si-ep20-rain-at-three-5274b9054751",
+      "backup_release_url": "https://github.com/jggagi/video-making/releases/tag/final-si-ep20-rain-at-three-5274b9054751",
+      "backup_download_url": "https://github.com/jggagi/video-making/releases/download/final-si-ep20-rain-at-three-5274b9054751/final--si-ep20-rain-at-three--deliveries--si-ep20-rain-at-three-----si-ep20-rain-at-three-xiaohongshu-120s-portrait--e6673f0a7488.mp4",
       "materialization": "APFS clonefile for new files; existing independent matches are retained",
       "verification": "SHA-256 matches archive catalog; stable stat and inode checks passed"
     },

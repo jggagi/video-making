@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "uncle_fu",
+    "seed": 213,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "她问我，爸爸，你小时候，在哪儿放船？",
+    "instruct": "用自然的普通话，像父亲轻声回忆一个雨夜。温暖，平静，略带感慨，正常语速，停顿自然，不要播音腔。"
+  },
+  "sha256": "872e56a9f6a67d564b7224b6e12e7010bead574343dab0d31d0eb445db1ef1c6",
+  "samples": 120960,
+  "sample_rate": 24000,
+  "duration": 5.04,
+  "elapsed": 3.3301069736480713
+}

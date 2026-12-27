@@ -1,0 +1,55 @@
+{
+  "id": "si-ep20-rain-at-three",
+  "title": "凌晨三点的雨",
+  "release_tag": "film-si-ep20-rain-at-three-5274b9054751",
+  "historical": false,
+  "duration_seconds": 120,
+  "project_path": "deliveries/si-ep20-rain-at-three/project",
+  "delivery_directory": "deliveries/si-ep20-rain-at-three",
+  "final_output_paths": {
+    "小红书": "deliveries/si-ep20-rain-at-three/小红书/si-ep20-rain-at-three-xiaohongshu-120s-portrait.mp4"
+  },
+  "final_output_dimensions": {
+    "小红书": [
+      2160,
+      3840
+    ]
+  },
+  "assets": [
+    {
+      "path": "deliveries/si-ep20-rain-at-three/review/motion-4980-5159.mp4",
+      "name": "si-ep20-rain-at-three--deliveries--si-ep20-rain-at-three--review--motion-4980-5159--c6914b3f6172.mp4",
+      "bytes": 8094828,
+      "sha256": "c6914b3f6172654df01932f2c662040a3fae517e720a703da1f841731cf7fc54",
+      "kind": "video",
+      "platform": "预览",
+      "measurements": {
+        "width": 2160,
+        "height": 3840,
+        "fps": "60/1",
+        "frames": "180",
+        "video_duration_seconds": 3.0,
+        "container_duration_seconds": 3.0
+      },
+      "download_url": "https://github.com/jggagi/video-making/releases/download/film-si-ep20-rain-at-three-5274b9054751/si-ep20-rain-at-three--deliveries--si-ep20-rain-at-three--review--motion-4980-5159--c6914b3f6172.mp4"
+    },
+    {
+      "path": "deliveries/si-ep20-rain-at-three/小红书/si-ep20-rain-at-three-xiaohongshu-120s-portrait.mp4",
+      "name": "si-ep20-rain-at-three--deliveries--si-ep20-rain-at-three-----si-ep20-rain-at-three-xiaohongshu-120s-portrait--e6673f0a7488.mp4",
+      "bytes": 320183330,
+      "sha256": "e6673f0a7488138ff5c16b445554390af42e68d446966e487b828232534e4e58",
+      "kind": "video",
+      "platform": "小红书",
+      "measurements": {
+        "width": 2160,
+        "height": 3840,
+        "fps": "60/1",
+        "frames": "7200",
+        "video_duration_seconds": 120.0,
+        "container_duration_seconds": 120.0
+      },
+      "download_url": "https://github.com/jggagi/video-making/releases/download/film-si-ep20-rain-at-three-5274b9054751/si-ep20-rain-at-three--deliveries--si-ep20-rain-at-three-----si-ep20-rain-at-three-xiaohongshu-120s-portrait--e6673f0a7488.mp4"
+    }
+  ],
+  "generated_by": "scripts/build-archive-catalog.py"
+}

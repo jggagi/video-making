@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "uncle_fu",
+    "seed": 215,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "小船刚一出发，就撞在了盆边。",
+    "instruct": "用自然的普通话，像父亲轻声回忆一个雨夜。温暖，平静，略带感慨，正常语速，停顿自然，不要播音腔。"
+  },
+  "sha256": "686db6f5f3a7dbbc652f079cf0ed45d7ab58b372e5d2ca561781ff128ea028eb",
+  "samples": 82560,
+  "sample_rate": 24000,
+  "duration": 3.44,
+  "elapsed": 2.4441890716552734
+}

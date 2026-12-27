@@ -1,0 +1,53 @@
+{
+  "platform": "小红书",
+  "publication_mode": "manual_handoff",
+  "status": "READY_FOR_MANUAL_PUBLICATION",
+  "planned_publisher": "user",
+  "video_path": "小红书/si-ep20-rain-at-three-xiaohongshu-120s-portrait.mp4",
+  "video_sha256": "e6673f0a7488138ff5c16b445554390af42e68d446966e487b828232534e4e58",
+  "video_size_bytes": 320183330,
+  "duration_seconds": 120,
+  "copy_file": "小红书/publication-copy.md",
+  "copy_sha256": "54a09f02ad7c9f2c184e47f9374623a3777268cc2d502a5afde15a88e074d725",
+  "title": "凌晨三点，我带女儿去淋雨",
+  "title_original": "凌晨三点的雨",
+  "short_title_draft": "凌晨三点，我带女儿去淋雨",
+  "body_draft": "女儿七岁了，没淋过雨。\n\n城市把每场雨都排在凌晨三点。末班车已经到站，卖菜的人还没出门。七年里，没一个人因为下雨迟到。\n\n昨天，她用一张旧车票折了条小红船。我给她接了一盆水。船刚一出发，就撞在了盆边。\n\n她问我，“爸爸，你小时候的河，也只有这么大吗？”\n\n那晚，我把闹钟拨到了两点五十九分。\n\n《一眼万年》第四季 · EP20《凌晨三点的雨》\n科幻虚构短片，画面由程序绘制，旁白由本地 AI 合成。\n\n你小时候放过的那条纸船，最后漂到了哪里？",
+  "cover_path": "小红书/cover-A.png",
+  "cover_sha256": "5bc7a0894eb91e03fcfbf48796e9187936f1fb4e1dfdae4c14c93232d6d3b02d",
+  "cover_raw_source_path": "project/scenes.h",
+  "cover_raw_source_sha256": "80eed5d87060002c60feecaf6970ff858e31fa1c22ee0face314cd19a8d0a3d5",
+  "cover_source_frame": 121,
+  "cover_crop_path": null,
+  "cover_crop_xywh": null,
+  "draft_topics": [
+    "一眼万年",
+    "科幻短片",
+    "亲子时光",
+    "童年记忆",
+    "人工智能",
+    "原创动画"
+  ],
+  "draft_content_declaration": "建议据实选择含 AI 合成内容的声明，注明本地合成旁白。",
+  "prepared": true,
+  "qa": {
+    "local_media_integrity": "SEE_REVIEW_REPORTS",
+    "cover_layout": "MODEL_REVIEWED",
+    "human_visual_review": "NOT_REVIEWED",
+    "human_audio_review": "NOT_REVIEWED"
+  },
+  "account_access": "none",
+  "cover_source_method": "Custom composition via scenes.h at frame 121. Not a video still.",
+  "cover_size_bytes": 11610999,
+  "cover_dimensions": [
+    2160,
+    3840
+  ],
+  "video_dimensions": [
+    2160,
+    3840
+  ],
+  "video_fps": 60,
+  "visibility_suggestion": "本人先核对预览和可见范围，再决定是否公开。",
+  "timing_suggestion": "建议在本人方便检查声音和画面的时段手动操作。"
+}

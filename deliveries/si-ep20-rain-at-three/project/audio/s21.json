@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "uncle_fu",
+    "seed": 229,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "它又问，耽误了多久？",
+    "instruct": "用自然的普通话，像父亲轻声回忆一个雨夜。温暖，平静，略带感慨，正常语速，停顿自然，不要播音腔。"
+  },
+  "sha256": "c70c705fd24b2a936aa9ef27d3d7e252d8823e28101b6c563746d6335001cf3e",
+  "samples": 67200,
+  "sample_rate": 24000,
+  "duration": 2.8,
+  "elapsed": 1.825605869293213
+}

@@ -1,0 +1,11 @@
+{
+  "work_id": "si-ep20-rain-at-three",
+  "verified_old_final_clones": 64,
+  "preserved_old_work_records": 35,
+  "old_sources_revalidated": false,
+  "final_path": "final/si-ep20-rain-at-three/小红书/si-ep20-rain-at-three-xiaohongshu-120s-portrait.mp4",
+  "sha256": "e6673f0a7488138ff5c16b445554390af42e68d446966e487b828232534e4e58",
+  "bytes": 320183330,
+  "independent_inode": true,
+  "method": "Scoped archive builder, APFS clone inputs from previous final library, full final builder and exact old-index equality."
+}

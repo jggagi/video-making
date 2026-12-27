@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "uncle_fu",
+    "seed": 217,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "那天夜里，我把闹钟，拨到了两点五十九分。",
+    "instruct": "用自然的普通话，像父亲轻声回忆一个雨夜。温暖，平静，略带感慨，正常语速，停顿自然，不要播音腔。"
+  },
+  "sha256": "c72e9119c7054c047324ef0bc02d210f171be8badb13be09e5f6f2ab9374497a",
+  "samples": 111360,
+  "sample_rate": 24000,
+  "duration": 4.64,
+  "elapsed": 3.106503963470459
+}

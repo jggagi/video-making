@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "title": "凌晨三点的雨",
+  "slug": "si-ep20-rain-at-three",
+  "platforms": [
+    "xiaohongshu"
+  ],
+  "duration_seconds": 120,
+  "fps": 60,
+  "total_frames": 7200,
+  "script": {
+    "path": "source/script.md",
+    "sha256": "13eecdd63152d186e7be425dd499fddd65b2a9675fc4f288e5dd967f26b38e08"
+  },
+  "audio": {
+    "mode": "narrated",
+    "master": "project/public/audio/master.wav"
+  },
+  "outputs": {
+    "xiaohongshu": {
+      "path": "小红书/si-ep20-rain-at-three-xiaohongshu-120s-portrait.mp4",
+      "width": 2160,
+      "height": 3840
+    }
+  },
+  "publication_required": true,
+  "manual_handoff_version": 2,
+  "creative_review_required": true,
+  "qa": {
+    "automated": "PASS",
+    "representative_frames": "MODEL_OBSERVED",
+    "continuous_human_review": "NOT_RUN",
+    "target_device_playback": "NOT_RUN",
+    "human_listening": "NOT_RUN",
+    "local_final": "PASS",
+    "review": "review/acceptance.md"
+  },
+  "visual_qc": {
+    "required": true,
+    "reports": {
+      "xiaohongshu": "review/visual-qc-xiaohongshu/report.json"
+    }
+  },
+  "final_movie_sha256": "e6673f0a7488138ff5c16b445554390af42e68d446966e487b828232534e4e58"
+}

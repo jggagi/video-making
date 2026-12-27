@@ -1262,6 +1262,30 @@
       ]
     },
     {
+      "id": "si-ep20-rain-at-three",
+      "title": "Final 成片备份 · 凌晨三点的雨",
+      "release_tag": "final-si-ep20-rain-at-three-5274b9054751",
+      "assets": [
+        {
+          "path": "final/si-ep20-rain-at-three/小红书/si-ep20-rain-at-three-xiaohongshu-120s-portrait.mp4",
+          "name": "final--si-ep20-rain-at-three--deliveries--si-ep20-rain-at-three-----si-ep20-rain-at-three-xiaohongshu-120s-portrait--e6673f0a7488.mp4",
+          "bytes": 320183330,
+          "sha256": "e6673f0a7488138ff5c16b445554390af42e68d446966e487b828232534e4e58",
+          "kind": "video",
+          "platform": "小红书",
+          "measurements": {
+            "width": 2160,
+            "height": 3840,
+            "fps": "60/1",
+            "frames": "7200",
+            "video_duration_seconds": 120.0,
+            "container_duration_seconds": 120.0
+          },
+          "download_url": "https://github.com/jggagi/video-making/releases/download/final-si-ep20-rain-at-three-5274b9054751/final--si-ep20-rain-at-three--deliveries--si-ep20-rain-at-three-----si-ep20-rain-at-three-xiaohongshu-120s-portrait--e6673f0a7488.mp4"
+        }
+      ]
+    },
+    {
       "id": "si-eternity",
       "title": "Final 成片备份 · 一眼万年",
       "release_tag": "final-si-eternity-66d480b1c859",

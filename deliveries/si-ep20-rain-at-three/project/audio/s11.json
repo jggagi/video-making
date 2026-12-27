@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "uncle_fu",
+    "seed": 219,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "第一滴雨，落在她摊开的手心里。",
+    "instruct": "用自然的普通话，像父亲轻声回忆一个雨夜。温暖，平静，略带感慨，正常语速，停顿自然，不要播音腔。"
+  },
+  "sha256": "eb579536a66d9d3c582ebb7e7bfa979b515da3b9a8e8a13bd1157f3ce46426d3",
+  "samples": 99840,
+  "sample_rate": 24000,
+  "duration": 4.16,
+  "elapsed": 2.6295223236083984
+}

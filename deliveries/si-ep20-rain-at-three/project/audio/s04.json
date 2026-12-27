@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "uncle_fu",
+    "seed": 212,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "昨天，女儿用一张旧车票，折了条小红船。",
+    "instruct": "用自然的普通话，像父亲轻声回忆一个雨夜。温暖，平静，略带感慨，正常语速，停顿自然，不要播音腔。"
+  },
+  "sha256": "9257d776442eddd835818cc1089747992182c39b1eb3e2830be0e12eb2c98ce9",
+  "samples": 120960,
+  "sample_rate": 24000,
+  "duration": 5.04,
+  "elapsed": 3.415832996368408
+}

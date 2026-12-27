@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "uncle_fu",
+    "seed": 348,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "她抬头看着我。爸爸，你小时候的河，也只有这么大吗？",
+    "instruct": "用自然的普通话，像父亲轻声回忆一个雨夜。温暖，平静，略带感慨，正常语速，停顿自然，不要播音腔。"
+  },
+  "sha256": "8d7e72481692d26cae402a681135b81c33db1d9e782fdaff806ab6a64197103b",
+  "samples": 157440,
+  "sample_rate": 24000,
+  "duration": 6.56,
+  "elapsed": 4.531585931777954
+}

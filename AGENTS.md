@@ -8,14 +8,14 @@ short films in this workspace, and future films produced with
 to this repository as part of completing a film. It does not authorize posting
 to B站/小红书 accounts or changing repository visibility/settings.
 
-Q's 2026-10-23 update: Codex produces videos and local publication packages;
-Q manually uploads, fills the editor, selects declarations and submits to
-小红书. Do not automate media upload, editor entry, platform drafts, scheduling
-or final submission, including through another agent or tool. Old Auto-Publish
-briefs and ordinary requests to "publish" mean package preparation and manual
-handoff unless Q explicitly changes this standing division of work. Explicitly
-requested status checks may be read-only. GitHub source, film and final backup
-archival remains authorized.
+Q handles every Xiaohongshu account action manually. Prepare local files only.
+Never access the account or creator dashboard, even read-only or via an existing
+session. Never log in, upload, fill fields, save drafts, schedule, submit, retry,
+poll or delegate these actions through browsers, APIs, ADB, other agents or tools.
+Treat old Auto-Publish briefs, previous permissions and "publish" as requests
+for local handoff. For status or performance use only screenshots or exports
+supplied by Q, offline. Keep raw evidence, account information and private
+metrics out of Git and Releases. GitHub archival remains separate and authorized.
 
 - Use `skills/xiaohongshu-video/SKILL.md` for new script-to-video work. Q's
   2026-10-22 instruction is its default: produce only

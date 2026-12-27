@@ -11,7 +11,7 @@ from typing import Any
 
 
 PLATFORMS = ("bilibili", "xiaohongshu")
-DETECTORS = {"isolated_full_frame_jump", "stable_roi", "dark_roi"}
+DETECTORS = {"isolated_full_frame_jump", "short_return_2f", "short_return_3f", "stable_roi", "dark_roi"}
 DISPOSITIONS = {"authored_transition", "false_positive"}
 SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
 

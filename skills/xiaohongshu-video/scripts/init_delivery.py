@@ -160,6 +160,9 @@ def build_manifest(
             "master": "project/public/audio/master.wav",
         },
         "outputs": outputs,
+        "publication_required": "xiaohongshu" in selected_platforms,
+        **({"manual_handoff_version": 2} if "xiaohongshu" in selected_platforms else {}),
+        "creative_review_required": "xiaohongshu" in selected_platforms,
         "qa": {
             "automated": "pending",
             "representative_frames": "pending",
@@ -255,6 +258,23 @@ def create_delivery(args: argparse.Namespace) -> Path:
         with script_destination.open("xb") as stream:
             created_files.append(script_destination)
             stream.write(script_bytes)
+
+        if "xiaohongshu" in selected_platforms:
+            assets = Path(__file__).resolve().parents[1] / "assets"
+            handoff = json.loads((assets / "publication-record-template.json").read_text(encoding="utf-8"))
+            handoff.update(title=args.title, duration_seconds=manifest["duration_seconds"],
+                           video_path=manifest["outputs"]["xiaohongshu"]["path"],
+                           copy_file="小红书/publication-copy.md")
+            templates = {
+                "小红书/publication-package.json": (json.dumps(handoff, ensure_ascii=False, indent=2) + "\n").encode(),
+                "小红书/manual-publish.md": (assets / "manual-publish.md").read_bytes(),
+                "review/creative-review.json": (assets / "creative-review.json").read_bytes(),
+            }
+            for name, content in templates.items():
+                destination = target / name
+                with destination.open("xb") as stream:
+                    created_files.append(destination)
+                    stream.write(content)
 
         manifest_destination = target / "delivery.json"
         with manifest_destination.open("xb") as stream:

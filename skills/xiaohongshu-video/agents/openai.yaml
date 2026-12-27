@@ -1,6 +1,6 @@
 interface:
-  display_name: "小红书剧本短片"
-  short_description: "制作小红书原生竖屏 4K 视频、封面文案与手动发布包，完成验收归档，由用户自行发布"
-  default_prompt: "使用 $xiaohongshu-video，根据以下剧本制作小红书短片，默认仅原生竖屏 4K、120 秒；对齐封面、标题、首句旁白和前三秒，完成渲染、验收、归档和本地发布包，交给我手动上传发布。"
+  display_name: "小红书短片与手动发布包"
+  short_description: "制作短片、复核五项创作细节、整理手动发布包并离线分析用户提供的数据"
+  default_prompt: "使用 $xiaohongshu-video，按我的请求制作或修订短片，或仅整理现有成片的封面、文案和本地发布包。由我手动发布。"
 policy:
   allow_implicit_invocation: true

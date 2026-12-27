@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Screen every decoded frame for isolated flashes and optional ROI changes.
+"""Screen every decoded frame for one- to three-frame flashes and optional ROI changes.
 
 This is a scaled, conservative heuristic screen. It does not establish visual,
 perceptual, listening, or device acceptance. Source cuts are preserved as
@@ -59,6 +59,7 @@ FRAME_BYTES_PER_INDEX = 16
 
 LIMITATIONS = [
     "Screening uses scaled RGB heuristics and does not replace full-resolution perceptual review.",
+    "Short returns need both surrounding frames. Cuts, fast motion and intentional flashes need human review.",
     "The scan does not establish human review, listening, or device playback acceptance.",
     "A frame with no heuristic flags may still contain visual defects outside these checks.",
 ]
@@ -133,6 +134,28 @@ def isolated_full_frame_jump(
         and middle_next_mae >= RGB_JUMP_FLOOR
         and previous_next_mae <= neighbor_limit
     )
+
+
+def mark_short_return(window: list[dict[str, Any]], length: int) -> None:
+    """Flag only a short, coherent excursion with similar exterior frames."""
+    if len(window) < length + 2:
+        return
+    first, *middle, last = window[-(length + 2):]
+    edge = min(middle[0]["row"]["full_frame_mae_prev_rgb"],
+               last["row"]["full_frame_mae_prev_rgb"])
+    if edge < RGB_JUMP_FLOOR:
+        return
+    tolerance = max(RGB_NEIGHBOR_LIMIT, 0.35 * edge)
+    if any(item["row"]["full_frame_mae_prev_rgb"] > tolerance for item in middle[1:]):
+        return
+    if rgb_mae(first["pixels"], last["pixels"]) > tolerance:
+        return
+    if length == 3 and rgb_mae(middle[0]["pixels"], middle[-1]["pixels"]) > tolerance:
+        return
+    for item in middle:
+        row = item["row"]
+        row["short_return_frames"] = length
+        row["short_return_edge_mae"] = edge
 
 
 def even_scaled_height(source_width: int, source_height: int, scaled_width: int) -> int:
@@ -457,6 +480,8 @@ def _row_template() -> dict[str, Any]:
         "full_frame_mae_next_rgb": None,
         "full_frame_mae_neighbors_rgb": None,
         "isolated_full_frame_jump": False,
+        "short_return_frames": 0,
+        "short_return_edge_mae": None,
         "stable_roi_template_mae_rgb": None,
         "stable_roi_consecutive_mae_rgb": None,
         "dark_roi_bright_pixels_gt100": None,
@@ -583,8 +608,8 @@ def scan_frames(
                 window.append({"pixels": frame, "row": row})
                 frame_count += 1
 
-                if len(window) == 3:
-                    previous, middle, following = window
+                if len(window) >= 3:
+                    previous, middle, following = window[-3:]
                     d_prev_mid = float(middle["row"]["full_frame_mae_prev_rgb"])
                     d_mid_next = float(following["row"]["full_frame_mae_prev_rgb"])
                     d_prev_next = rgb_mae(previous["pixels"], following["pixels"])
@@ -592,12 +617,13 @@ def scan_frames(
                     middle["row"]["isolated_full_frame_jump"] = isolated_full_frame_jump(
                         d_prev_mid, d_mid_next, d_prev_next
                     )
-                    for item in window[:2]:
-                        item_frame = int(item["row"]["frame"])
-                        if item_frame > written_through:
-                            _write_spool_row(writer, item["row"])
-                            written_through = item_frame
-                    window.pop(0)
+                for length in (2, 3):
+                    mark_short_return(window, length)
+                # Retain the four most recent frames until all lookahead is known.
+                if len(window) == 5:
+                    oldest = window.pop(0)["row"]
+                    _write_spool_row(writer, oldest)
+                    written_through = oldest["frame"]
 
             for item in window:
                 item_frame = int(item["row"]["frame"])
@@ -707,6 +733,8 @@ def _row_reasons(
         return reasons
     if row["isolated_full_frame_jump"] == "True":
         reasons.append("isolated_full_frame_jump")
+    if row["short_return_frames"] in ("2", "3"):
+        reasons.append("short_return_" + row["short_return_frames"] + "f")
     threshold = thresholds["stable_roi_template_mae_rgb"]
     value = row["stable_roi_template_mae_rgb"]
     if threshold is not None and value and float(value) > threshold["threshold"]:
@@ -728,6 +756,8 @@ def _suspicion_score(
     thresholds: dict[str, dict[str, float] | None],
 ) -> float:
     scores: list[float] = []
+    if row["short_return_edge_mae"]:
+        scores.append(float(row["short_return_edge_mae"]) / RGB_JUMP_FLOOR)
     if "isolated_full_frame_jump" in reasons:
         prev_delta = float(row["full_frame_mae_prev_rgb"] or 0.0)
         next_delta = float(row["full_frame_mae_next_rgb"] or 0.0)
@@ -843,6 +873,7 @@ def _publish_metrics(
         "frame", "time_seconds", "status", "partial_bytes",
         "full_frame_mae_prev_rgb", "full_frame_mae_next_rgb",
         "full_frame_mae_neighbors_rgb", "isolated_full_frame_jump",
+        "short_return_frames", "short_return_edge_mae",
         "stable_roi_template_mae_rgb", "stable_roi_template_threshold",
         "stable_roi_consecutive_mae_rgb", "stable_roi_consecutive_threshold",
         "dark_roi_bright_pixels_gt100", "dark_roi_bright_pixels_threshold",
@@ -1008,7 +1039,7 @@ def main(argv: list[str] | None = None) -> int:
                 and frame_count_matches
                 and hash_matches
             )
-            analysis = ["isolated_full_frame_jump"]
+            analysis = ["isolated_full_frame_jump", "short_return_2f", "short_return_3f"]
             if args.stable_roi is not None:
                 analysis.append("stable_roi")
             if args.dark_roi is not None:
@@ -1028,6 +1059,7 @@ def main(argv: list[str] | None = None) -> int:
                     "stable_roi_normalized_xywh": list(args.stable_roi) if args.stable_roi else None,
                     "dark_roi_normalized_xywh": list(args.dark_roi) if args.dark_roi else None,
                     "isolated_jump_mae_floor": RGB_JUMP_FLOOR,
+                    "short_return_lengths": [2, 3],
                     "isolated_jump_neighbor_limit": "max(3, 0.35 * min(prev_middle_mae, middle_next_mae))",
                     "stable_roi_threshold": "median + 8 * (1.4826 * MAD), floor 8 RGB MAE",
                     "dark_roi_threshold": "median + 8 * (1.4826 * MAD), floor 50 pixels with luma > 100",

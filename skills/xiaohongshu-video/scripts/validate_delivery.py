@@ -728,6 +728,7 @@ def validate(
         except OSError:
             pass
 
+    total_frames = None
     target_duration: Fraction | None = None
     target_duration_seconds: int | float | None = None
     selected_platforms = tuple(OUTPUTS)
@@ -758,6 +759,20 @@ def validate(
             )
             failures.extend(output_reports[key]["failures"])
 
+    creative = {"status": "NOT_CHECKED", "issues": []}
+    publication_conflicts = []
+    if manifest is not None and "xiaohongshu" in selected_platforms:
+        package = validate_package(root, manifest, output_reports["xiaohongshu"])
+        creative = validate_creative_review(root, manifest, output_reports["xiaohongshu"], package)
+        checks["creative_review"] = creative["status"]
+        checks["publication_package"] = package["status"]
+        failures.extend(package["failures"])
+        publication_conflicts = package.get("status_conflicts", [])
+        checks["publication_record_consistency"] = (
+            "CONFLICT" if publication_conflicts else
+            "NO_CONFLICT_DETECTED" if package["status"] == "PASS" else "NOT_CHECKED"
+        )
+
     qc_manifest = manifest if manifest is not None else {"visual_qc": None}
     output_hashes = {
         key: output_reports[key].get("sha256") for key in output_reports
@@ -768,9 +783,10 @@ def validate(
     failures.extend(visual_qc["failures"])
 
     scan_incomplete = source_scan is not None and source_scan["status"] == "INCOMPLETE"
+    review_pending = bool(publication_conflicts) or creative["status"] == "INCOMPLETE"
     status = ("INCOMPLETE" if skip_decode else
               "FAIL" if non_visual_failures or visual_qc["status"] == "FAIL" else
-              "INCOMPLETE" if visual_qc["status"] == "INCOMPLETE" or scan_incomplete else "PASS")
+              "INCOMPLETE" if visual_qc["status"] == "INCOMPLETE" or scan_incomplete or review_pending else "PASS")
     report = {
         "schema_version": 1,
         "generated_at_utc": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
@@ -780,6 +796,8 @@ def validate(
         "checks": checks,
         "outputs": output_reports,
         "visual_qc": visual_qc,
+        "publication_status_conflicts": publication_conflicts,
+        "creative_review": creative,
         "failures": failures,
         "human_review": {
             "representative_frames": "pending",
@@ -798,9 +816,172 @@ def validate(
     print(f"Report: {report_path.relative_to(root).as_posix()}")
     if source_scan is not None:
         print(f"Source scan status: {source_scan['status']}")
+    for issue in creative["issues"]:
+        print(f"- creative review: {issue}", file=sys.stderr)
+    for conflict in publication_conflicts:
+        print(f"- publication record: {conflict}", file=sys.stderr)
     for failure in failures:
         print(f"- {failure}", file=sys.stderr)
     return 0 if status == "PASS" else 1
+
+
+def validate_package(root, manifest, media):
+    folder = root / "小红书"
+    record = folder / "publication-package.json"
+    required = manifest.get("publication_required", False)
+    errors = []
+    conflicts = []
+    cover_digest = None
+
+    def check(ok, field):
+        if not ok:
+            errors.append("publication_package: " + field)
+
+    def local(value):
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError("missing file path")
+        for parent in ((folder, root) if len(Path(value).parts) == 1 else (root, folder)):
+            path = (parent / value).resolve()
+            path.relative_to(root)
+            if path.is_file() and path.stat().st_size:
+                return path
+        raise ValueError(f"missing or empty file: {value}")
+
+    try:
+        if type(required) is not bool:
+            raise ValueError("publication_required must be boolean")
+        if "manual_handoff_version" in manifest and (manifest["manual_handoff_version"] != 2 or not required):
+            raise ValueError("unsupported or disabled manual handoff")
+        if not required and not record.exists() and not record.is_symlink():
+            return {"status": "NOT_CHECKED", "failures": []}
+        record.resolve().relative_to(root)
+        if not record.is_file():
+            raise ValueError("missing publication-package.json")
+        data = json.loads(record.read_text(encoding="utf-8"))
+        if not isinstance(data, dict):
+            raise ValueError("expected JSON object")
+        # False verification booleans mean "unconfirmed". Only an explicit
+        # denial of submission contradicts positive verification evidence.
+        if data.get("submission_attempted") is False:
+            for key in ("submission_verified", "publication_verified", "public_visibility_verified"):
+                if data.get(key) is True:
+                    conflicts.append(f"submission_attempted=false conflicts with {key}=true")
+        # The pre-handoff EP19 format only identifies the input. Preserve
+        # its historical publication outcome without certifying a new kit.
+        if not required and "video_path" not in data and isinstance(data.get("input_file"), dict):
+            original = data["input_file"]
+            video = local(original.get("path"))
+            check(video.relative_to(root).as_posix() == media.get("path"), "legacy video_path mismatch")
+            check(bool(media.get("sha256")) and original.get("sha256") == media.get("sha256"),
+                  "legacy video_sha256 mismatch")
+            check(original.get("bytes") == video.stat().st_size, "legacy video_size mismatch")
+            check(original.get("duration_seconds") is not None and original.get("duration_seconds") ==
+                  media.get("measurements", {}).get("video", {}).get("duration_seconds"), "legacy duration mismatch")
+            return {"status": "FAIL" if errors else "LEGACY_VIDEO_ONLY",
+                    "failures": errors, "status_conflicts": conflicts}
+
+        if data.get("account_access", "none") != "none":
+            raise ValueError("account access is not allowed")
+        if required:
+            # New handoffs must describe local files only. Older manifests did
+            # not have account_access and may contain historical observations.
+            if manifest.get("manual_handoff_version") == 2:
+                check(data.get("account_access") == "none", "account access must be none")
+                for key in ("submission_attempted", "submission_verified", "publication_verified",
+                            "public_visibility_verified", "scheduled", "final_action_actor",
+                            "upload_status", "submission_method", "scheduled_at"):
+                    if data.get(key) is not None and data[key] is not False:
+                        conflicts.append(f"unexpected platform action in handoff: {key}")
+            check(data.get("prepared") is True and data.get("status") == "READY_FOR_MANUAL_PUBLICATION",
+                  "expected prepared manual package")
+            check(data.get("publication_mode") == "manual_handoff" and data.get("planned_publisher") == "user",
+                  "manual handoff required")
+        video = local(data.get("video_path"))
+        check(video.relative_to(root).as_posix() == media.get("path"), "video_path mismatch")
+        check(bool(media.get("sha256")) and data.get("video_sha256") == media.get("sha256"), "video_sha256 mismatch")
+        check(type(data.get("video_size_bytes")) is int and data["video_size_bytes"] == video.stat().st_size,
+              "video_size_bytes mismatch")
+        duration = data.get("duration_seconds")
+        measured = media.get("measurements", {}).get("video", {}).get("duration_seconds")
+        check(type(duration) in (float, int) and duration > 0 and measured is not None
+              and abs(duration - measured) <= 0.05, "duration_seconds mismatch")
+        cover = local(data.get("cover_path"))
+        copy = local(data.get("copy_file"))
+        manual = local("小红书/manual-publish.md")
+        check(len({video, cover, copy, manual}) == 4, "duplicate files")
+        cover_digest = sha256_file(cover)
+        check(cover_digest == data.get("cover_sha256"), "cover_sha256 mismatch")
+        # Decode only local still image bytes, without following media URLs.
+        with cover.open("rb") as image:
+            probe = subprocess.run(
+                ["ffmpeg", "-nostdin", "-v", "error", "-xerror", "-protocol_whitelist", "pipe",
+                 "-f", "image2pipe", "-i", "pipe:0", "-frames:v", "1", "-vf", "scale=1:1",
+                 "-pix_fmt", "rgb24", "-f", "rawvideo", "pipe:1"],
+                stdin=image, capture_output=True, timeout=15)
+        check(probe.returncode == 0 and len(probe.stdout) == 3, "cover decode failed")
+        if required or data.get("copy_sha256") is not None:
+            check(sha256_file(copy) == data.get("copy_sha256"), "copy_sha256 mismatch")
+        for path in (copy, manual):
+            check(bool(path.read_text(encoding="utf-8").strip()), f"blank text: {path.name}")
+    except (OSError, ValueError, RuntimeError, OverflowError, subprocess.TimeoutExpired) as exc:
+        errors.append(f"publication_package: {exc}")
+    return {"status": "FAIL" if errors else "PASS", "failures": errors,
+            "status_conflicts": conflicts, "cover_sha256": cover_digest}
+
+
+def validate_creative_review(root, manifest, media, package):
+    """Check that observations match this cut. Never infer creative or human approval."""
+    required = manifest.get("creative_review_required", False)
+    if required is False:
+        return {"status": "NOT_CHECKED", "issues": []}
+    issues = []
+    result = {"status": "INCOMPLETE", "issues": issues}
+    try:
+        if required is not True:
+            raise ValueError("creative_review_required must be boolean")
+        path = root / "review" / "creative-review.json"
+        path.resolve().relative_to(root)
+        if not path.is_file():
+            raise ValueError("missing review/creative-review.json")
+        review = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(review, dict):
+            raise ValueError("expected a creative review object")
+        for key, digest in (("video_sha256", media.get("sha256")),
+                            ("cover_sha256", package.get("cover_sha256"))):
+            if not digest or review.get(key) != digest:
+                issues.append(f"{key} missing or stale")
+
+        audio = manifest.get("audio")
+        mode = audio.get("mode") if isinstance(audio, dict) else None
+        for key in ("opening", "thumbnail", "narration", "memory", "series"):
+            item = review.get(key)
+            if not isinstance(item, dict):
+                issues.append(f"{key}: missing review")
+                continue
+            evidence = item.get("evidence")
+            if not isinstance(evidence, str) or not evidence.strip():
+                issues.append(f"{key}: missing evidence")
+            decision = item.get("decision")
+            exempt = key == "series" or (key == "narration" and mode in ("silent", "provided"))
+            if decision == "not_applicable" and exempt:
+                continue
+            if decision != "reviewed":
+                issues.append(f"{key}: revision or review needed")
+                continue
+            if key == "narration":
+                count = item.get("spoken_characters")
+                seconds = item.get("active_seconds")
+                duration = media.get("measurements", {}).get("video", {}).get("duration_seconds")
+                if (type(count) is int and count > 0 and type(seconds) in (int, float)
+                        and duration is not None and 0 < seconds <= duration):
+                    result["spoken_characters_per_active_second"] = round(count / seconds, 3)
+                else:
+                    issues.append("narration: check spoken_characters and active_seconds")
+    except (OSError, ValueError, RuntimeError, OverflowError) as exc:
+        issues.append(str(exc))
+    if not issues:
+        result["status"] = "COMPLETE"
+    return result
 
 
 def main() -> int:

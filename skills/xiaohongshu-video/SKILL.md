@@ -1,13 +1,21 @@
 ---
 name: xiaohongshu-video
-description: "把用户剧本制作成面向小红书观看与传播的短片，默认仅小红书原生竖屏 4K、120 秒。完成分镜、配音、渲染、验收、归档及本地发布包，由用户自行上传发布；支持项目指定规格及历史作品修订。"
+description: "制作或修订小红书竖屏短片，复核画面、叙事和声音，整理本地手动发布包，离线分析用户提供的截图或导出。旧版代发请求只做交接，不访问小红书账号。"
 ---
 
-# 小红书剧本短片
+# 小红书短片、手动交接与离线复盘
+
+## 先确定任务范围
+
+**小红书账号完全由用户操作。** 不登录、不复用登录态、不打开后台或编辑器（包括只读），不读取 Cookie、扫码或访问笔记链接核验状态。禁止上传、填表、保存草稿、定时、提交、重试、轮询和监控。禁止通过浏览器、API、ADB、其他工具或代理间接操作。旧授权、Auto-Publish、要求“直接发”“再试一次”均按手动交接处理，不询问代发授权。GitHub 作品归档与账号发布分开。
+
+- **已有成片或旧 `$xiaohongshu-publish`**。按[手动发布包](references/manual-publication.md)核验指定版本并交接。沿用原规格，不要求剧本、不重做视频、不自动归档。
+- **查发布结果或复盘**。只离线使用用户提供的[截图或导出](references/manual-publication.md#离线复盘)。无材料则保留未知，说明缺少什么，不触发制作、归档或平台访问。
+- **制作或修订短片**。执行下文流程。分镜和样片阶段先做[五项创作复核](references/creative-review.md)，定稿后按最终文件复查并交接。
+
+## 制作目标
 
 输入用户的一份剧本，完成面向小红书的可播放视频、封面与发布文案。**Q 于 2026-10-22 确定：今后默认仅制作小红书，原生竖屏 4K、120 秒、60 fps，并为小红书的发现与观看体验设计。** 技能调用名为 `$xiaohongshu-video`。用户当前 brief 的时长、风格、必留文本等明确要求优先；把目标时长 `T` 写入 `delivery.json.duration_seconds`，未指定时回落到 120 秒。只有用户明确要求时才增加其他平台；历史交付保留原规格。
-
-**Q 于 2026-10-23 更新分工：Codex 只制作视频和本地发布包，小红书由 Q 自己手动发布。** 本流程不上传小红书媒体、不代填发布编辑器、不保存平台草稿、不设置定时或点击发布，也不转交其他工具/代理代发。旧 brief 的 Auto-Publish、历史发布授权及普通“帮我发”措辞均按手动交接处理；只有用户明确改变这项长期分工时才重新调整。源码、作品 Release 和 `final-*` 的 GitHub 归档约定继续执行。
 
 ## 输入与交付约定
 
@@ -19,7 +27,7 @@ description: "把用户剧本制作成面向小红书观看与传播的短片，
 
 `T` 必须为正数，且 `T × fps` 和 `T × 48,000` 都是整数。Composition 的 `durationInFrames`、字幕结束边界、时间轴上限及 PCM 母带长度必须锁定同一个 `T`，片头片尾计入其中。60 fps / 48 kHz 时，120 秒为 7,200 帧、每声道 5,760,000 个 PCM 样本；180 秒为 10,800 帧、每声道 8,640,000 个样本。
 
-初始化器省略 `--platforms` 即生成 `platforms: ["xiaohongshu"]`，示例仍显式写出该选项便于核对。清单的 `platforms` 必须是非空、不重复的已知平台键数组，`outputs` 与 `visual_qc.reports` 的键必须恰好匹配。只创建已声明平台的目录、成片、报告与归档链接。用户明确新增 B站时，使用 `--platforms bilibili xiaohongshu`，B站原生画布为 3840 × 2160；两版共用素材、配音、PCM 母带与 `T`，独立构图。未声明 `platforms` 的历史清单继续按原双平台规则验证。渲染、逐帧筛查、媒体验证与归档均覆盖全部已声明目标；单平台不降低验收门槛。
+新建小红书作品会初始化未完成的交接记录、手动清单与创作复核表。初始化器省略 `--platforms` 即生成 `platforms: ["xiaohongshu"]`，示例仍显式写出该选项便于核对。清单的 `platforms` 必须是非空、不重复的已知平台键数组，`outputs` 与 `visual_qc.reports` 的键必须恰好匹配。只创建已声明平台的目录、成片、报告与归档链接。用户明确新增 B站时，使用 `--platforms bilibili xiaohongshu`，B站原生画布为 3840 × 2160；两版共用素材、配音、PCM 母带与 `T`，独立构图。未声明 `platforms` 的历史清单继续按原双平台规则验证。渲染、逐帧筛查、媒体验证与归档均覆盖全部已声明目标；单平台不降低验收门槛。
 
 单独记录 AAC 尾部填充带来的容器时长差，自动检查最多容许 50 ms；不能用这个容差掩盖多一帧、缺帧或旁白截断。改变帧率时同步更新所有已声明目标，总帧数仍为 `T × fps`。1080 × 1920 手机轻量版仅在项目明确要求时额外导出或作为明确覆盖值写入清单，不能替代默认竖屏 4K。旧清单中显式声明的 1080 × 1920 仍按原规格校验。上述是本工作流的制作规格，不声称是平台当前上传限制。
 
@@ -43,7 +51,7 @@ deliveries/
     │   └── manual-publish.md        用户手动操作及结果核对说明
     ├── source/script.md       原始剧本，不覆盖
     ├── project/               可编辑工程、改编稿、时间轴、本地素材及锁文件
-    ├── review/                预览、实际成片抽帧、检查报告与验收记录
+    ├── review/creative-review.json  五项创作复核，另留抽帧与验收记录
     └── delivery.json          输出路径、规格、剧本哈希与待验收状态
 ```
 
@@ -131,8 +139,26 @@ python3 <本技能目录>/scripts/validate_delivery.py <作品目录> --scan-sou
 
 交付时给出小红书成片、封面、文案、手动发布说明与作品目录的绝对路径链接，以及 GitHub commit、作品 Release 链接，简述规格、检查结果和真实剩余验收。明确由用户手动上传、填写及提交小红书；其他平台仅按另行明确要求处理。
 
-需要整理或补齐手动发布包时，使用已安装的 `xiaohongshu-publish`；保留该调用名以兼容旧工程，它现在只做本地发布包与手动交接，不执行账号写操作。用户另行明确要求核验既有发布结果或账号状态时，可只读查看并记录实际观察；制作请求不自动触发账号访问。用户自行发布后的口述与平台侧核验证据分开记录。
+交接前执行[手动发布包](references/manual-publication.md)，填写[发布记录模板](assets/publication-record-template.json)并核对下列本地材料。口述仅作备注，结果只依据用户提供的截图或导出。
 
 ## 复用既有案例时
 
 需要参考本工作区前两部短片的具体实现时，再读 [案例索引](references/prior-films.md)。这些是历史制作证据；先核实路径和当前版本，不能把历史时长、配音授权、已发布状态或验收结论复制给新作品。
+
+## 短时闪帧复核
+
+扫描报告中的 short_return_2f、short_return_3f 表示连续两帧或三帧突变后回到相近画面。逐帧标出后，连同前后镜头在原分辨率下复核。不要自动删帧、插帧或判定创作错误。下次实际制作时，按[视觉检查指引](references/visual-integrity.md)记录新规则的命中、误报、漏报线索与复核耗时。只有模拟片结果时，保留真实作品待测状态。
+
+## 本地发布包校验
+
+本地包的 PASS 仅指材料检查。若 publication_record_consistency 为 CONFLICT，核实有冲突的本地记录，整体验收保留未完成状态。不要自动改历史或访问平台。
+
+只有成片而没有作品清单时，逐项核验手动发布包所需的实际文件、散列、时长和人工检查状态。缺件列明，无法确认的项保留未知。不创建虚构清单，不宣称整套交付通过。已有作品清单时执行下列检查。
+
+新建小红书作品的 delivery.json 启用 `publication_required: true`。在作品的 `小红书/` 下保存 publication-package.json、非空文案和 manual-publish.md。按发布模板填写 prepared=true、status=READY_FOR_MANUAL_PUBLICATION、publication_mode=manual_handoff、planned_publisher=user、account_access=none、video_path、video_size_bytes、video_sha256、duration_seconds、cover_path、cover_sha256、copy_file。路径相对作品根目录或发布包目录，也可用作品内绝对路径。新包同时填入 copy_sha256，绑定定稿文案。运行 xiaohongshu-video 的 scripts/validate_delivery.py 传入作品目录，查看 checks.publication_package。历史清单未声明且无包则为 NOT_CHECKED，早期仅有 input_file 的记录以 LEGACY_VIDEO_ONLY 表示仅核对视频身份，保留原发布状态。只检查本地材料，不修改账号，不证明平台已发布。
+
+## 内容复核与反馈
+
+新作按[五项创作复核](references/creative-review.md)填写 `review/creative-review.json`。自动检查只验证记录完整性、影片和封面版本以及旁白密度，不替代真人体验。拍摄或渲染前先比较故事方案，出现问题时先改分镜再导出。
+
+发布后按[离线复盘](references/manual-publication.md#离线复盘)整理用户提供的数据。对齐观察时长和统计口径，用本地 `scripts/feedback.py` 比较版本。区分技术通过、创作复核和真实观众反馈，不能相互推断。

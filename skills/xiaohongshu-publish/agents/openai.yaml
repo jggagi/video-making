@@ -1,3 +1,5 @@
 interface:
-  display_name: "小红书手动发布包"
-  short_description: "整理小红书手动发布材料，按明确请求只读核验既有发布结果"
+  display_name: "小红书手动发布包（旧入口）"
+  short_description: "兼容旧项目，仅交接本地材料或复盘用户提供的截图与导出，不访问账号"
+policy:
+  allow_implicit_invocation: false

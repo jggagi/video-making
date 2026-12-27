@@ -1,0 +1,33 @@
+{
+  "platform": "小红书",
+  "publication_mode": "manual_handoff",
+  "status": "PACKAGE_NOT_STARTED",
+  "planned_publisher": "user",
+  "video_path": null,
+  "video_sha256": null,
+  "video_size_bytes": null,
+  "duration_seconds": null,
+  "copy_file": null,
+  "copy_sha256": null,
+  "title": null,
+  "title_original": null,
+  "short_title_draft": null,
+  "body_draft": null,
+  "cover_path": null,
+  "cover_sha256": null,
+  "cover_raw_source_path": null,
+  "cover_raw_source_sha256": null,
+  "cover_source_frame": null,
+  "cover_crop_path": null,
+  "cover_crop_xywh": null,
+  "draft_topics": [],
+  "draft_content_declaration": null,
+  "prepared": false,
+  "qa": {
+    "local_media_integrity": "UNKNOWN",
+    "cover_layout": "NOT_REVIEWED",
+    "human_visual_review": "NOT_REVIEWED",
+    "human_audio_review": "NOT_REVIEWED"
+  },
+  "account_access": "none"
+}

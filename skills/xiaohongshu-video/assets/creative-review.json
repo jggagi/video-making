@@ -1,0 +1,9 @@
+{
+  "video_sha256": null,
+  "cover_sha256": null,
+  "opening": {"decision": "pending", "evidence": ""},
+  "thumbnail": {"decision": "pending", "evidence": ""},
+  "narration": {"decision": "pending", "evidence": "", "spoken_characters": null, "active_seconds": null},
+  "memory": {"decision": "pending", "evidence": ""},
+  "series": {"decision": "pending", "evidence": ""}
+}

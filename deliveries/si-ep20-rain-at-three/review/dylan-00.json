@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "dylan",
+    "seed": 208,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "我女儿七岁了。她没淋过雨。",
+    "instruct": "用自然的普通话，像父亲轻声回忆一个雨夜。温暖，平静，略带感慨，正常语速，停顿自然，不要播音腔。"
+  },
+  "sha256": "43b6b56aea9f16b02f0d61214758b0574ac466246e1b34dcf5ff17107acaf3b6",
+  "samples": 65280,
+  "sample_rate": 24000,
+  "duration": 2.72,
+  "elapsed": 1.928184986114502
+}

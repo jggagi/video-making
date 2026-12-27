@@ -4,7 +4,7 @@
 
 ## 旁白选择
 
-在本机用相同开场白、指令和种子试听 Uncle_Fu 与 Dylan。前者用约 3.44 秒讲完两句，后者约 2.72 秒。选 Uncle_Fu，第一句结束后有时间看清黄雨衣和纸船，第二句的轻声更接近父亲回忆的口气。台词由父亲转述，女儿没有单独配音。
+在本机用相同开场白、指令和种子试听 [Uncle_Fu](../project/audio/s00.wav) 与 [Dylan](dylan-00.wav)。前者用约 3.44 秒讲完两句，后者约 2.72 秒。选 Uncle_Fu，第一句结束后有时间看清黄雨衣和纸船，第二句的轻声更接近父亲回忆的口气。台词由父亲转述，女儿没有单独配音。
 
 使用 Qwen3-TTS 12Hz 1.7B CustomVoice 的 MLX 8 位版本，在 Mac 上离线合成 23 段，保留第 7、8、10、18、20 段的第二次录音（编号从 0 开始）。未上传台词、克隆人声或加速旁白。雨声、闹钟和水滴由程序合成，无背景音乐。复现入口见 [工程说明](../project/README.md)。
 
@@ -20,3 +20,11 @@
 ## 归档范围
 
 历史原始输出存在迁移软链接。本集单独构建作品清单，沿用历史作品条目，用旧成片库的 APFS 克隆在隔离目录重建合并索引，逐项比对已有 35 部作品与 64 份正式成片。历史原始路径未改动。新成片另存于根目录 final，和工作副本位于同一块盘。
+
+## GitHub 复核
+
+[工程版本](https://github.com/jggagi/video-making/commit/eb1af86db44727f776632a50d564635007d7614d)对应 [作品归档](https://github.com/jggagi/video-making/releases/tag/film-si-ep20-rain-at-three-5274b9054751) 和 [独立的正式成片备份](https://github.com/jggagi/video-making/releases/tag/final-si-ep20-rain-at-three-5274b9054751)。两处均已公开，作品归档含 1 份正式成片和 1 份试片，成片备份仅含正式版本。
+
+- [作品核验记录](github-film-verification.json)与[成片库核验记录](../../../final/backup-verification.json)覆盖本集两处归档和全部 36 部作品的 65 份成片。逐项比对远端字节数、SHA-256、下载地址与本地文件，历史 35 部作品的备份记录不变。
+- [恢复抽测](final-restore-probe.json)在隔离目录实际下载本集正片。重复执行时跳过匹配文件，未改变文件身份。抽测后已清理独立恢复目录，未改工作副本和正式副本。
+- GitHub 归档与小红书账号完全分开，交接状态仍为待用户手动发布。

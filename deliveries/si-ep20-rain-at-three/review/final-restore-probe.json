@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "verified_at_utc": "2026-12-27T10:07:33.451195+00:00",
+  "work_id": "si-ep20-rain-at-three",
+  "source_commit": "eb1af86db44727f776632a50d564635007d7614d",
+  "asset": {
+    "path": "final/si-ep20-rain-at-three/小红书/si-ep20-rain-at-three-xiaohongshu-120s-portrait.mp4",
+    "name": "final--si-ep20-rain-at-three--deliveries--si-ep20-rain-at-three-----si-ep20-rain-at-three-xiaohongshu-120s-portrait--e6673f0a7488.mp4",
+    "bytes": 320183330,
+    "sha256": "e6673f0a7488138ff5c16b445554390af42e68d446966e487b828232534e4e58",
+    "kind": "video",
+    "platform": "小红书",
+    "measurements": {
+      "width": 2160,
+      "height": 3840,
+      "fps": "60/1",
+      "frames": "7200",
+      "video_duration_seconds": 120.0,
+      "container_duration_seconds": 120.0
+    },
+    "download_url": "https://github.com/jggagi/video-making/releases/download/final-si-ep20-rain-at-three-5274b9054751/final--si-ep20-rain-at-three--deliveries--si-ep20-rain-at-three-----si-ep20-rain-at-three-xiaohongshu-120s-portrait--e6673f0a7488.mp4"
+  },
+  "localMovieAndFinal": {
+    "matchedBeforeRestore": true,
+    "matchedAfterRestore": true,
+    "before": {
+      "deliveryMovie": {
+        "sha256": "e6673f0a7488138ff5c16b445554390af42e68d446966e487b828232534e4e58",
+        "bytes": 320183330,
+        "inode": 1586507
+      },
+      "localFinal": {
+        "sha256": "e6673f0a7488138ff5c16b445554390af42e68d446966e487b828232534e4e58",
+        "bytes": 320183330,
+        "inode": 1603128
+      }
+    },
+    "after": {
+      "deliveryMovie": {
+        "sha256": "e6673f0a7488138ff5c16b445554390af42e68d446966e487b828232534e4e58",
+        "bytes": 320183330,
+        "inode": 1586507
+      },
+      "localFinal": {
+        "sha256": "e6673f0a7488138ff5c16b445554390af42e68d446966e487b828232534e4e58",
+        "bytes": 320183330,
+        "inode": 1603128
+      }
+    }
+  },
+  "restored": {
+    "sha256": "e6673f0a7488138ff5c16b445554390af42e68d446966e487b828232534e4e58",
+    "bytes": 320183330,
+    "inode": 1621722
+  },
+  "firstRunOutput": "Restored: final/si-ep20-rain-at-three/小红书/si-ep20-rain-at-three-xiaohongshu-120s-portrait.mp4 (320,183,330 bytes)\nRestore complete: 0 already verified, 1 downloaded",
+  "secondRunOutput": "Restore complete: 1 already verified, 0 downloaded",
+  "secondRunSkippedMatchingFile": true,
+  "repeatPreservedFileInode": true,
+  "isolatedTemporaryDirectoryCleanedAfterVerification": true
+}

@@ -14,3 +14,11 @@
 - [逐帧检查](visual-qc-xiaohongshu/report.json)未发现疑似闪帧。视频码流 SHA-256 和 43 条字幕与初版一致。沿用首版已复核的 [前段](sheet-01.jpg)、[中段](sheet-02.jpg) 与 [后段](sheet-03.jpg) 抽帧，来源见 [帧号表](sample-frames.json)。
 - [编码后测量](encoded-audio-qa.json)为 −16.03 LUFS、−1.59 dBTP。开头、中段和片尾三个采样位置相对于母带的时差均为零。字幕按句对齐，未作逐字转写。
 - [本地成片副本](local-final-addition.json)已验散列。历史作品存在迁移软链接，本次用隔离目录建索引，核验原有 36 个版本与 65 份成片记录均未改变。
+
+[11.5 秒混音试听](ryan-preview.wav)取自正片的 0–4 秒和 46–53.5 秒，片段间淡出与淡入。
+
+## GitHub 归档
+
+[作品 Release](https://github.com/jggagi/video-making/releases/tag/film-si-ep20-rain-at-three-v02-ryan-7175ffbb9489) 和 [成片备份](https://github.com/jggagi/video-making/releases/tag/final-si-ep20-rain-at-three-v02-ryan-7175ffbb9489) 各留存一份 Ryan 正片。[作品核验](github-film-verification.json)和[全库核验](../../../final/backup-verification.json)已比对本地文件、下载地址、大小与远端 SHA-256。共 37 个作品版本，66 份正式成片。
+
+[独立恢复抽测](final-restore-probe.json)成功下载 Ryan 正片，再次执行时跳过了已验证文件。抽测目录已清理。

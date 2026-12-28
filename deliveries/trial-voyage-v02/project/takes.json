@@ -1,0 +1,70 @@
+{
+  "0001": {
+    "settings": {
+      "text": "她踢我了。梁工，四十一号，不是赢了吗？那，船上的人呢？另外那九千九百九十九艘船上，我也生了她吗？",
+      "speaker": "vivian",
+      "language": "chinese",
+      "instruct": "年轻的母亲，轻柔、自然、贴近耳边的普通话。刚听见女儿的声音，意外又欢喜。随后感到不安，克制地轻声追问，句子间稍停，最后问得小心翼翼。",
+      "seed": 317,
+      "temperature": 0.58,
+      "max_tokens": 1024
+    },
+    "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "sha256": "61fadc8cfd464de9ec78ae52cf6449ca6a664fe542e921531c517be0bdbb36d9",
+    "selection": "full"
+  },
+  "b0003": {
+    "settings": {
+      "text": "赢的是图纸，王秀。第一艘船啊，还没造呢。",
+      "speaker": "ryan",
+      "language": "chinese",
+      "instruct": "疲惫的中年男人，口语化交谈，难过得压低声音，像在安慰一个人，轻声叹息。",
+      "seed": 349,
+      "temperature": 0.58,
+      "max_tokens": 1024
+    },
+    "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "sha256": "ce4d9c1209d73a50892354a188d18c9777f86bc15724fb34202fe96c0751cbb6",
+    "selection": "full"
+  },
+  "letter-ok": {
+    "settings": {
+      "text": "王荔后来过得好吗？你们说，我替女儿投了赞成票，同意试航结束就关闭本船。可我签字那天，只是去育婴室接她。我该怎么签，才能只把孩子领回来？请你们告诉我。",
+      "speaker": "vivian",
+      "language": "chinese",
+      "instruct": "年轻的母亲，轻柔、自然、贴近耳边的普通话。刚听见女儿的声音，意外又欢喜。随后感到不安，克制地轻声追问，句子间稍停，最后问得小心翼翼。",
+      "seed": 317,
+      "temperature": 0.58,
+      "max_tokens": 1024
+    },
+    "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "sha256": "e485afa46535c5966fa23df865934dd5d5b8d8f1bfe3d24fd35f8a6d56daaefd",
+    "selection": "0–19.03 s"
+  },
+  "qing": {
+    "settings": {
+      "text": "两百年了，地球头一回给我们写信。可王荔，已经去世一百零七年了。名单是昨晚寄的，才过了九个小时。从这儿到地球，光都得走十六年。图纸，建城手册，还有出生名册。船上出生的两百三十七万人，王荔排第一。她妈妈王秀，还附了一封信。我查得到她哪年结婚，哪年退休。可她过得好不好，哪一栏也没写。有一段采访，他们忘了关录音机。",
+      "speaker": "sohee",
+      "language": "chinese",
+      "instruct": "标准普通话，三十来岁的中国女性，低声回忆亲身经历的怪事。平实，近讲，略带困惑，说话利落而清晰。句子之间稍停。",
+      "seed": 317,
+      "temperature": 0.58,
+      "max_tokens": 1024
+    },
+    "sha256": "9089655125c211ebfd24a09325f7dfe558da65683f745812f91171efd1009fa9",
+    "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit"
+  },
+  "old": {
+    "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "sha256": "a302e46a1884d8cbc96e10533015c099b8b66c1201d9ba3e28aa5964c1413454",
+    "settings": {
+      "text": "花生糖呢？藏哪儿了？你年轻那会儿，不是说活到七十就够了吗？",
+      "speaker": "uncle_fu",
+      "language": "chinese",
+      "instruct": "八十九岁老先生，非常苍老，沙哑微颤，语速慢，气息短，低声耳语，普通话，开着玩笑，偷偷地在笑，温柔地问自己的老伴。说得随意，缓缓地。",
+      "seed": 327,
+      "temperature": 0.58,
+      "max_tokens": 1024
+    }
+  }
+}

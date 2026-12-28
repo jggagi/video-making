@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "title": "试航",
+  "slug": "trial-voyage-v02",
+  "platforms": [
+    "bilibili",
+    "xiaohongshu"
+  ],
+  "distribution": {
+    "bilibili": "bilibili",
+    "xiaohongshu": "xiaohongshu",
+    "youtube": "bilibili"
+  },
+  "duration_seconds": 120,
+  "fps": 24,
+  "total_frames": 2880,
+  "script": {
+    "path": "source/script.md",
+    "sha256": "5d2a6054f517e28e67a567139a7eafbc9e85cde510101fde0f380ab26a0b2a14"
+  },
+  "audio": {
+    "mode": "narrated",
+    "master": "project/public/audio/master.wav"
+  },
+  "outputs": {
+    "bilibili": {
+      "path": "B站/trial-voyage-v02-bilibili-120s-4k.mp4",
+      "width": 3840,
+      "height": 2160
+    },
+    "xiaohongshu": {
+      "path": "小红书/trial-voyage-v02-xiaohongshu-120s-portrait.mp4",
+      "width": 2160,
+      "height": 3840
+    }
+  },
+  "publication_required": true,
+  "manual_handoff_version": 2,
+  "creative_review_required": true,
+  "qa": {
+    "automated": "see_media_validation",
+    "representative_frames": "model_reviewed",
+    "continuous_human_review": "pending",
+    "target_device_playback": "pending"
+  },
+  "visual_qc": {
+    "required": true,
+    "reports": {
+      "bilibili": "review/visual-qc-bilibili/report.json",
+      "xiaohongshu": "review/visual-qc-xiaohongshu/report.json"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "serena",
+    "seed": 311,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "那时候我哪晓得，八十九了还这么好玩，哈哈哈哈。",
+    "instruct": "一位年纪很大的老太太，嗓音苍老微哑，亲切而随意，带着浓浓的笑意跟老伴闲聊，最后没忍住笑了起来。"
+  },
+  "sha256": "8f5d8abe1fe0798e11578ccda4c81573f678a9c8eba6593271b19948369130fb",
+  "samples": 138240,
+  "sample_rate": 24000,
+  "duration": 5.76,
+  "elapsed": 6.924318075180054
+}

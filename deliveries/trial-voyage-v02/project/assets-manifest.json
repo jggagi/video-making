@@ -1,0 +1,180 @@
+{
+  "reuse": "两种构图共用，全片只编码一次 AAC。离线语音 revision 为项目配置值。",
+  "assets": [
+    {
+      "id": "0001",
+      "path": "project/dry/0001.wav",
+      "sha256": "61fadc8cfd464de9ec78ae52cf6449ca6a664fe542e921531c517be0bdbb36d9",
+      "bytes": 756524,
+      "settings": {
+        "text": "她踢我了。梁工，四十一号，不是赢了吗？那，船上的人呢？另外那九千九百九十九艘船上，我也生了她吗？",
+        "speaker": "vivian",
+        "language": "chinese",
+        "instruct": "年轻的母亲，轻柔、自然、贴近耳边的普通话。刚听见女儿的声音，意外又欢喜。随后感到不安，克制地轻声追问，句子间稍停，最后问得小心翼翼。",
+        "seed": 317,
+        "temperature": 0.58,
+        "max_tokens": 1024
+      },
+      "sample_rate": 24000,
+      "samples": 378240,
+      "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit"
+    },
+    {
+      "id": "archive",
+      "path": "project/dry/archive.wav",
+      "sha256": "8f5d8abe1fe0798e11578ccda4c81573f678a9c8eba6593271b19948369130fb",
+      "bytes": 276524,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "serena",
+        "seed": 311,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "那时候我哪晓得，八十九了还这么好玩，哈哈哈哈。",
+        "instruct": "一位年纪很大的老太太，嗓音苍老微哑，亲切而随意，带着浓浓的笑意跟老伴闲聊，最后没忍住笑了起来。"
+      },
+      "sample_rate": 24000,
+      "samples": 138240,
+      "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit"
+    },
+    {
+      "id": "b0003",
+      "path": "project/dry/b0003.wav",
+      "sha256": "ce4d9c1209d73a50892354a188d18c9777f86bc15724fb34202fe96c0751cbb6",
+      "bytes": 349484,
+      "settings": {
+        "text": "赢的是图纸，王秀。第一艘船啊，还没造呢。",
+        "speaker": "ryan",
+        "language": "chinese",
+        "instruct": "疲惫的中年男人，口语化交谈，难过得压低声音，像在安慰一个人，轻声叹息。",
+        "seed": 349,
+        "temperature": 0.58,
+        "max_tokens": 1024
+      },
+      "sample_rate": 24000,
+      "samples": 174720,
+      "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit"
+    },
+    {
+      "id": "letter-ok",
+      "path": "project/dry/letter-ok.wav",
+      "sha256": "e485afa46535c5966fa23df865934dd5d5b8d8f1bfe3d24fd35f8a6d56daaefd",
+      "bytes": 913518,
+      "settings": {
+        "text": "王荔后来过得好吗？你们说，我替女儿投了赞成票，同意试航结束就关闭本船。可我签字那天，只是去育婴室接她。我该怎么签，才能只把孩子领回来？请你们告诉我。",
+        "speaker": "vivian",
+        "language": "chinese",
+        "instruct": "年轻的母亲，轻柔、自然、贴近耳边的普通话。刚听见女儿的声音，意外又欢喜。随后感到不安，克制地轻声追问，句子间稍停，最后问得小心翼翼。",
+        "seed": 317,
+        "temperature": 0.58,
+        "max_tokens": 1024
+      },
+      "sample_rate": 24000,
+      "samples": 456720,
+      "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit"
+    },
+    {
+      "id": "old",
+      "path": "project/dry/old.wav",
+      "sha256": "a302e46a1884d8cbc96e10533015c099b8b66c1201d9ba3e28aa5964c1413454",
+      "bytes": 430124,
+      "settings": {
+        "text": "花生糖呢？藏哪儿了？你年轻那会儿，不是说活到七十就够了吗？",
+        "speaker": "uncle_fu",
+        "language": "chinese",
+        "instruct": "八十九岁老先生，非常苍老，沙哑微颤，语速慢，气息短，低声耳语，普通话，开着玩笑，偷偷地在笑，温柔地问自己的老伴。说得随意，缓缓地。",
+        "seed": 327,
+        "temperature": 0.58,
+        "max_tokens": 1024
+      },
+      "sample_rate": 24000,
+      "samples": 215040,
+      "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit"
+    },
+    {
+      "id": "qing",
+      "path": "project/dry/qing.wav",
+      "sha256": "9089655125c211ebfd24a09325f7dfe558da65683f745812f91171efd1009fa9",
+      "bytes": 3321644,
+      "settings": {
+        "text": "两百年了，地球头一回给我们写信。可王荔，已经去世一百零七年了。名单是昨晚寄的，才过了九个小时。从这儿到地球，光都得走十六年。图纸，建城手册，还有出生名册。船上出生的两百三十七万人，王荔排第一。她妈妈王秀，还附了一封信。我查得到她哪年结婚，哪年退休。可她过得好不好，哪一栏也没写。有一段采访，他们忘了关录音机。",
+        "speaker": "sohee",
+        "language": "chinese",
+        "instruct": "标准普通话，三十来岁的中国女性，低声回忆亲身经历的怪事。平实，近讲，略带困惑，说话利落而清晰。句子之间稍停。",
+        "seed": 317,
+        "temperature": 0.58,
+        "max_tokens": 1024
+      },
+      "sample_rate": 24000,
+      "samples": 1660800,
+      "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit"
+    },
+    {
+      "id": "take-40",
+      "path": "project/dry/take-40.wav",
+      "sha256": "cf95556626b603201e20b2152ac7aa1cc389e6385a73508961a090490a8a2645",
+      "bytes": 238124,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "serena",
+        "seed": 350,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "在你屁股底下呀。呵呵呵。",
+        "instruct": "温柔的老奶奶，苍老沙哑，随意地跟自己老伴小声开玩笑，非常平静自然，声音低沉，语速偏快。"
+      },
+      "sample_rate": 24000,
+      "samples": 119040,
+      "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit"
+    },
+    {
+      "id": "memories",
+      "path": "project/memories.png",
+      "sha256": "1da17e4105183f63691892da21a362bc2af3eb1a3911858ecc499747b72fdd09",
+      "bytes": 3313868,
+      "model": "ImageGen",
+      "prompt_file": "project/prompts.json",
+      "prompt_key": "memories",
+      "background": "opaque",
+      "seed": null
+    },
+    {
+      "id": "master",
+      "path": "project/public/audio/master.wav",
+      "sha256": "30f05c69459521f37cfba7ad9d0ab8973b80e6c29f2edfc41ef95c13b3f6e80a",
+      "bytes": 23040044,
+      "source": "project/mix.py"
+    },
+    {
+      "id": "shared",
+      "path": "project/public/audio/shared.m4a",
+      "sha256": "77eba8f728454621144376afa096b7764dc3aa6ec4c3426665cf58c8db4d74a7",
+      "bytes": 3852451,
+      "source": "master.wav → FFmpeg AAC 256k"
+    },
+    {
+      "id": "sets",
+      "path": "project/sets.png",
+      "sha256": "e7efede94b8fbe8d04eef1761f5876d0fca7e08aaf5140e4980fd4b6d3b86ad5",
+      "bytes": 2919442,
+      "model": "ImageGen",
+      "prompt_file": "project/prompts.json",
+      "prompt_key": "sets",
+      "background": "opaque",
+      "seed": null
+    },
+    {
+      "id": "town",
+      "path": "project/town.png",
+      "sha256": "3f1f43d6b9d4b3d62c6d66a5d7bef8f3198ea92f6e0738b074e2aa68c2e14dd7",
+      "bytes": 3223948,
+      "model": "ImageGen",
+      "prompt_file": "project/prompts.json",
+      "prompt_key": "town",
+      "background": "opaque",
+      "seed": null
+    }
+  ]
+}

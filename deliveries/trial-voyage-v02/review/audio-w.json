@@ -1,0 +1,28 @@
+{
+  "aac_sha256": "27c35b96fb8c63d9b678e223c31df0c9ad0b6ad1a1b4c31bd08646534642b33c",
+  "aac_decoded_samples_per_channel": 5760000,
+  "master_samples_per_channel": 5760000,
+  "sync": [
+    {
+      "at_seconds": 1,
+      "lag_samples": 0,
+      "correlation": 0.999945
+    },
+    {
+      "at_seconds": 58,
+      "lag_samples": 0,
+      "correlation": 0.999956
+    },
+    {
+      "at_seconds": 84,
+      "lag_samples": 0,
+      "correlation": 0.999994
+    },
+    {
+      "at_seconds": 116,
+      "lag_samples": 0,
+      "correlation": 0.999986
+    }
+  ],
+  "measurement": "Integrated loudness:\n    I:         -16.6 LUFS\n    Threshold: -28.0 LUFS\n\n  Loudness range:\n    LRA:         7.2 LU\n    Threshold: -38.0 LUFS\n    LRA low:   -22.4 LUFS\n    LRA high:  -15.1 LUFS\n\n  True peak:\n    Peak:       -2.3 dBFS"
+}

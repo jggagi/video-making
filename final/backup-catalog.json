@@ -1424,6 +1424,47 @@
           "download_url": "https://github.com/jggagi/video-making/releases/download/final-trial-voyage-v01-4353c788732a/final--trial-voyage-v01--deliveries--trial-voyage-v01-----trial-voyage-v01-xiaohongshu-120s-portrait--3de6a466a530.mp4"
         }
       ]
+    },
+    {
+      "id": "trial-voyage-v02",
+      "title": "Final 成片备份 · 试航",
+      "release_tag": "final-trial-voyage-v02-4139e8f7eeae",
+      "assets": [
+        {
+          "path": "final/trial-voyage-v02/B站/trial-voyage-v02-bilibili-120s-4k.mp4",
+          "name": "final--trial-voyage-v02--deliveries--trial-voyage-v02--B---trial-voyage-v02-bilibili-120s-4k--164e671d1f0c.mp4",
+          "bytes": 369028440,
+          "sha256": "164e671d1f0c4581836282bc36dcfc3e7e328862e47dedebc9a8db2407ca5b4d",
+          "kind": "video",
+          "platform": "B站",
+          "measurements": {
+            "width": 3840,
+            "height": 2160,
+            "fps": "24/1",
+            "frames": "2880",
+            "video_duration_seconds": 120.0,
+            "container_duration_seconds": 120.0
+          },
+          "download_url": "https://github.com/jggagi/video-making/releases/download/final-trial-voyage-v02-4139e8f7eeae/final--trial-voyage-v02--deliveries--trial-voyage-v02--B---trial-voyage-v02-bilibili-120s-4k--164e671d1f0c.mp4"
+        },
+        {
+          "path": "final/trial-voyage-v02/小红书/trial-voyage-v02-xiaohongshu-120s-portrait.mp4",
+          "name": "final--trial-voyage-v02--deliveries--trial-voyage-v02-----trial-voyage-v02-xiaohongshu-120s-portrait--e7ed8b85ae94.mp4",
+          "bytes": 325483120,
+          "sha256": "e7ed8b85ae94d09f7dfbff1986270f406b953b10dc59bbd3fab0b9cd0007b452",
+          "kind": "video",
+          "platform": "小红书",
+          "measurements": {
+            "width": 2160,
+            "height": 3840,
+            "fps": "24/1",
+            "frames": "2880",
+            "video_duration_seconds": 120.0,
+            "container_duration_seconds": 120.0
+          },
+          "download_url": "https://github.com/jggagi/video-making/releases/download/final-trial-voyage-v02-4139e8f7eeae/final--trial-voyage-v02--deliveries--trial-voyage-v02-----trial-voyage-v02-xiaohongshu-120s-portrait--e7ed8b85ae94.mp4"
+        }
+      ]
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "generated_by": "scripts/build-final-library.py",
-  "total_files": 68,
-  "logical_bytes": 10705999396,
+  "total_files": 70,
+  "logical_bytes": 11400510956,
   "files": [
     {
       "source_path": "out/extended/兰亭集序-展厅增强版-1080p.mp4",
@@ -1021,6 +1021,36 @@
       "backup_release_tag": "final-trial-voyage-v01-4353c788732a",
       "backup_release_url": "https://github.com/jggagi/video-making/releases/tag/final-trial-voyage-v01-4353c788732a",
       "backup_download_url": "https://github.com/jggagi/video-making/releases/download/final-trial-voyage-v01-4353c788732a/final--trial-voyage-v01--deliveries--trial-voyage-v01-----trial-voyage-v01-xiaohongshu-120s-portrait--3de6a466a530.mp4",
+      "materialization": "APFS clonefile for new files; existing independent matches are retained",
+      "verification": "SHA-256 matches archive catalog; stable stat and inode checks passed"
+    },
+    {
+      "source_path": "deliveries/trial-voyage-v02/B站/trial-voyage-v02-bilibili-120s-4k.mp4",
+      "final_path": "final/trial-voyage-v02/B站/trial-voyage-v02-bilibili-120s-4k.mp4",
+      "work_id": "trial-voyage-v02",
+      "title": "试航",
+      "platform": "B站",
+      "bytes": 369028440,
+      "sha256": "164e671d1f0c4581836282bc36dcfc3e7e328862e47dedebc9a8db2407ca5b4d",
+      "download_url": "https://github.com/jggagi/video-making/releases/download/film-trial-voyage-v02-4139e8f7eeae/trial-voyage-v02--deliveries--trial-voyage-v02--B---trial-voyage-v02-bilibili-120s-4k--164e671d1f0c.mp4",
+      "backup_release_tag": "final-trial-voyage-v02-4139e8f7eeae",
+      "backup_release_url": "https://github.com/jggagi/video-making/releases/tag/final-trial-voyage-v02-4139e8f7eeae",
+      "backup_download_url": "https://github.com/jggagi/video-making/releases/download/final-trial-voyage-v02-4139e8f7eeae/final--trial-voyage-v02--deliveries--trial-voyage-v02--B---trial-voyage-v02-bilibili-120s-4k--164e671d1f0c.mp4",
+      "materialization": "APFS clonefile for new files; existing independent matches are retained",
+      "verification": "SHA-256 matches archive catalog; stable stat and inode checks passed"
+    },
+    {
+      "source_path": "deliveries/trial-voyage-v02/小红书/trial-voyage-v02-xiaohongshu-120s-portrait.mp4",
+      "final_path": "final/trial-voyage-v02/小红书/trial-voyage-v02-xiaohongshu-120s-portrait.mp4",
+      "work_id": "trial-voyage-v02",
+      "title": "试航",
+      "platform": "小红书",
+      "bytes": 325483120,
+      "sha256": "e7ed8b85ae94d09f7dfbff1986270f406b953b10dc59bbd3fab0b9cd0007b452",
+      "download_url": "https://github.com/jggagi/video-making/releases/download/film-trial-voyage-v02-4139e8f7eeae/trial-voyage-v02--deliveries--trial-voyage-v02-----trial-voyage-v02-xiaohongshu-120s-portrait--e7ed8b85ae94.mp4",
+      "backup_release_tag": "final-trial-voyage-v02-4139e8f7eeae",
+      "backup_release_url": "https://github.com/jggagi/video-making/releases/tag/final-trial-voyage-v02-4139e8f7eeae",
+      "backup_download_url": "https://github.com/jggagi/video-making/releases/download/final-trial-voyage-v02-4139e8f7eeae/final--trial-voyage-v02--deliveries--trial-voyage-v02-----trial-voyage-v02-xiaohongshu-120s-portrait--e7ed8b85ae94.mp4",
       "materialization": "APFS clonefile for new files; existing independent matches are retained",
       "verification": "SHA-256 matches archive catalog; stable stat and inode checks passed"
     }

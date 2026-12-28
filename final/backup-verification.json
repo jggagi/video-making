@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "status": "COMPLETE",
-  "verified_at_utc": "2026-12-28T04:10:19.754049+00:00",
+  "verified_at_utc": "2026-12-28T15:37:55.730329+00:00",
   "repository": "jggagi/video-making",
-  "source_commit": "1f8b9b4c8b4ff4d4a6e32d07db6b76d1df8fb005",
+  "source_commit": "33e0d4cfbd98eaa7a79a88e81721c7dbca2fef81",
   "catalog_path": "final/backup-catalog.json",
-  "catalog_sha256": "e78fba7f58865de75b41c0864051c70ee2a6a97c57d9c21f25b716014853b2f6",
-  "upload_receipt_sha256": "346b6538c2a21b373aedd75ad70366d57862ab499cd10842257b7f9449f0363a",
+  "catalog_sha256": "e985a061aa816491082816c9d26f72f486ac156d7a094fe58efc3e521310e968",
+  "upload_receipt_sha256": "44cfdcab20e3772c3723ea03d60ceb0ec4f933676ee6c5953e1c1a7df13ae90c",
   "verification_method": "Fresh published GitHub Release API inventory plus all local final file hashes; every remote size, SHA-256 digest and URL matched the current catalog.",
-  "verified_releases": 38,
-  "verified_files": 68,
-  "verified_bytes": 10705999396,
+  "verified_releases": 39,
+  "verified_files": 70,
+  "verified_bytes": 11400510956,
   "works": [
     {
       "id": "lanting",
@@ -1071,17 +1071,47 @@
           "local_and_remote_match": true
         }
       ]
+    },
+    {
+      "id": "trial-voyage-v02",
+      "title": "Final 成片备份 · 试航",
+      "release_tag": "final-trial-voyage-v02-4139e8f7eeae",
+      "release_url": "https://github.com/jggagi/video-making/releases/tag/final-trial-voyage-v02-4139e8f7eeae",
+      "release_target": "33e0d4cfbd98eaa7a79a88e81721c7dbca2fef81",
+      "release_draft": false,
+      "assets": [
+        {
+          "path": "final/trial-voyage-v02/B站/trial-voyage-v02-bilibili-120s-4k.mp4",
+          "name": "final--trial-voyage-v02--deliveries--trial-voyage-v02--B---trial-voyage-v02-bilibili-120s-4k--164e671d1f0c.mp4",
+          "bytes": 369028440,
+          "sha256": "164e671d1f0c4581836282bc36dcfc3e7e328862e47dedebc9a8db2407ca5b4d",
+          "github_digest": "sha256:164e671d1f0c4581836282bc36dcfc3e7e328862e47dedebc9a8db2407ca5b4d",
+          "github_asset_id": 959295449,
+          "download_url": "https://github.com/jggagi/video-making/releases/download/final-trial-voyage-v02-4139e8f7eeae/final--trial-voyage-v02--deliveries--trial-voyage-v02--B---trial-voyage-v02-bilibili-120s-4k--164e671d1f0c.mp4",
+          "local_and_remote_match": true
+        },
+        {
+          "path": "final/trial-voyage-v02/小红书/trial-voyage-v02-xiaohongshu-120s-portrait.mp4",
+          "name": "final--trial-voyage-v02--deliveries--trial-voyage-v02-----trial-voyage-v02-xiaohongshu-120s-portrait--e7ed8b85ae94.mp4",
+          "bytes": 325483120,
+          "sha256": "e7ed8b85ae94d09f7dfbff1986270f406b953b10dc59bbd3fab0b9cd0007b452",
+          "github_digest": "sha256:e7ed8b85ae94d09f7dfbff1986270f406b953b10dc59bbd3fab0b9cd0007b452",
+          "github_asset_id": 959300191,
+          "download_url": "https://github.com/jggagi/video-making/releases/download/final-trial-voyage-v02-4139e8f7eeae/final--trial-voyage-v02--deliveries--trial-voyage-v02-----trial-voyage-v02-xiaohongshu-120s-portrait--e7ed8b85ae94.mp4",
+          "local_and_remote_match": true
+        }
+      ]
     }
   ],
   "restore_probe": {
     "status": "PASS",
     "scope": "仅抽测《试航》竖版。使用隔离目录和单资产清单从公开的 final Release 下载，验证相对路径、字节数与 SHA-256，再次运行恢复器时跳过匹配项。",
-    "work_id": "trial-voyage-v01",
-    "sha256": "3de6a466a530adba426508179732d82aef9a5436fae617f31165e6c15780be12",
-    "bytes": 298639138,
+    "work_id": "trial-voyage-v02",
+    "sha256": "e7ed8b85ae94d09f7dfbff1986270f406b953b10dc59bbd3fab0b9cd0007b452",
+    "bytes": 325483120,
     "second_run_skipped_matching_file": true,
     "repeat_preserved_file_identity": true,
-    "report_path": "deliveries/trial-voyage-v01/review/final-restore-probe.json",
-    "report_sha256": "110fdbeada2f9554836c4a296dd546fa72b8cdaec04f528deb9acb53dcca06e0"
+    "report_path": "deliveries/trial-voyage-v02/review/final-restore-probe.json",
+    "report_sha256": "5883dde7be533ac4ddeeba8008e3db911b45081d8c2bcf245afe08bb32fe1840"
   }
 }

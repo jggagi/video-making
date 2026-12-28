@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "scope": "仅抽测《试航》竖版。使用隔离目录和单资产清单从公开的 final Release 下载，验证相对路径、字节数与 SHA-256，再次运行恢复器时跳过匹配项。",
+  "work_id": "trial-voyage-v02",
+  "sha256": "e7ed8b85ae94d09f7dfbff1986270f406b953b10dc59bbd3fab0b9cd0007b452",
+  "bytes": 325483120,
+  "second_run_skipped_matching_file": true,
+  "repeat_preserved_file_identity": true,
+  "verified_at_utc": "2026-12-28T15:38:37.728511+00:00",
+  "source_commit": "33e0d4cfbd98eaa7a79a88e81721c7dbca2fef81",
+  "asset": {
+    "path": "final/trial-voyage-v02/小红书/trial-voyage-v02-xiaohongshu-120s-portrait.mp4",
+    "name": "final--trial-voyage-v02--deliveries--trial-voyage-v02-----trial-voyage-v02-xiaohongshu-120s-portrait--e7ed8b85ae94.mp4",
+    "bytes": 325483120,
+    "sha256": "e7ed8b85ae94d09f7dfbff1986270f406b953b10dc59bbd3fab0b9cd0007b452",
+    "kind": "video",
+    "platform": "小红书",
+    "measurements": {
+      "width": 2160,
+      "height": 3840,
+      "fps": "24/1",
+      "frames": "2880",
+      "video_duration_seconds": 120.0,
+      "container_duration_seconds": 120.0
+    },
+    "download_url": "https://github.com/jggagi/video-making/releases/download/final-trial-voyage-v02-4139e8f7eeae/final--trial-voyage-v02--deliveries--trial-voyage-v02-----trial-voyage-v02-xiaohongshu-120s-portrait--e7ed8b85ae94.mp4"
+  },
+  "restorer": "scripts/fetch-archive-assets.py",
+  "first_run_downloaded": 1,
+  "second_run_downloaded": 0,
+  "temporary_directory_removed": true,
+  "local_delivery_and_final_match": true
+}

@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "ryan",
+    "seed": 339,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "三个月前，计算机把她和同伴们，送上了一万艘模拟飞船。",
+    "instruct": "普通话。三十五岁成熟男性，温润，放松，略低声，在讲一件亲身经历的往事。句间停顿短，语气平静、自然，吐字清晰，中等语速，没有播音腔。"
+  },
+  "sha256": "59a6e7ce3df1e2988a200f6ec31978543ce6436a617dd86be5947dcecbf2fcc6",
+  "samples": 153600,
+  "sample_rate": 24000,
+  "duration": 6.4,
+  "elapsed": 3.6456871032714844
+}

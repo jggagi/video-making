@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-28T03:47:32.875606+00:00",
+  "media_path": "小红书/trial-voyage-v01-xiaohongshu-120s-portrait.mp4",
+  "media_sha256": "3de6a466a530adba426508179732d82aef9a5436fae617f31165e6c15780be12",
+  "probe": {
+    "codec_name": "h264",
+    "width": 2160,
+    "height": 3840,
+    "fps": {
+      "numerator": 24,
+      "denominator": 1,
+      "decimal": 24.0
+    },
+    "fps_source": "avg_frame_rate",
+    "duration_seconds": 120.0,
+    "nb_frames": "2880",
+    "geometry_basis": "FFprobe coded video dimensions; FFmpeg autorotation is disabled"
+  },
+  "scan": {
+    "mode": "continuous_from_start",
+    "every_frame": true,
+    "no_input_seek": true,
+    "decoded_frames": 2880,
+    "expected_frames": 2880,
+    "return_code": 0,
+    "analysis": [
+      "isolated_full_frame_jump",
+      "short_return_2f",
+      "short_return_3f"
+    ],
+    "scaled_width": 360,
+    "scaled_height": 640,
+    "config": {
+      "width_requested": 360,
+      "stable_roi_normalized_xywh": null,
+      "dark_roi_normalized_xywh": null,
+      "isolated_jump_mae_floor": 12.0,
+      "short_return_lengths": [
+        2,
+        3
+      ],
+      "isolated_jump_neighbor_limit": "max(3, 0.35 * min(prev_middle_mae, middle_next_mae))",
+      "stable_roi_threshold": "median + 8 * (1.4826 * MAD), floor 8 RGB MAE",
+      "dark_roi_threshold": "median + 8 * (1.4826 * MAD), floor 50 pixels with luma > 100",
+      "dark_roi_bright_luma_threshold_exclusive": 100.0,
+      "ffmpeg_threads": 2,
+      "ffmpeg_filter_threads": 2,
+      "pixel_format": "rgb24",
+      "autorotate": false
+    },
+    "partial_frame_bytes": 0,
+    "frame_count_matches_expected": true,
+    "media_sha256_after": "3de6a466a530adba426508179732d82aef9a5436fae617f31165e6c15780be12",
+    "media_sha256_matches": true,
+    "complete": true,
+    "decode_error": null,
+    "incomplete_reasons": [],
+    "stderr_tail": ""
+  },
+  "roi_thresholds": {
+    "stable_roi_template_mae_rgb": null,
+    "stable_roi_consecutive_mae_rgb": null,
+    "dark_roi_bright_pixels_gt100": null
+  },
+  "flagged_frames": [],
+  "flag_reviews": [],
+  "limitations": [
+    "Screening uses scaled RGB heuristics and does not replace full-resolution perceptual review.",
+    "Short returns need both surrounding frames. Cuts, fast motion and intentional flashes need human review.",
+    "The scan does not establish human review, listening, or device playback acceptance.",
+    "A frame with no heuristic flags may still contain visual defects outside these checks."
+  ],
+  "evidence_files": {
+    "metrics_csv": "metrics.csv",
+    "suspicious_contact_jpeg": "suspicious-contact.jpg"
+  },
+  "commands": {
+    "ffprobe": [
+      "ffprobe",
+      "-v",
+      "error",
+      "-select_streams",
+      "v:0",
+      "-show_entries",
+      "stream=codec_name,width,height,avg_frame_rate,r_frame_rate,duration,nb_frames",
+      "-show_entries",
+      "format=duration",
+      "-of",
+      "json",
+      "小红书/trial-voyage-v01-xiaohongshu-120s-portrait.mp4"
+    ],
+    "ffmpeg": [
+      "ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-nostdin",
+      "-threads",
+      "2",
+      "-filter_threads",
+      "2",
+      "-noautorotate",
+      "-i",
+      "小红书/trial-voyage-v01-xiaohongshu-120s-portrait.mp4",
+      "-map",
+      "0:v:0",
+      "-an",
+      "-sn",
+      "-dn",
+      "-vf",
+      "scale=360:640:flags=bilinear",
+      "-vsync",
+      "0",
+      "-pix_fmt",
+      "rgb24",
+      "-f",
+      "rawvideo",
+      "pipe:1"
+    ]
+  },
+  "summary": {
+    "flagged_frame_count": 0,
+    "contact_sheet_frame_numbers": []
+  }
+}

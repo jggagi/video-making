@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "serena",
+    "seed": 317,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "那个时候我哪晓得，八十九了还这么好玩儿，哈哈哈哈，哈哈哈哈！好嘛。",
+    "instruct": "苍老，年迈，年老的奶奶，气息微弱，嗓音苍老颤抖。语气轻快，带着温柔的笑意，和老头子聊天，说完了忍不住一直乐呵呵地笑。"
+  },
+  "sha256": "44c4693b255f0deeb1b9d1e76043db58da5852682e9e157c5d74a346fee5efe1",
+  "samples": 282240,
+  "sample_rate": 24000,
+  "duration": 11.76,
+  "elapsed": 6.7155420780181885
+}

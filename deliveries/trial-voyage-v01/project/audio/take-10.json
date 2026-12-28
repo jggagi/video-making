@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "vivian",
+    "seed": 320,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "王荔后来过得好吗？",
+    "instruct": "年轻母亲，三十岁，轻柔温暖的标准普通话，略带疲惫，真诚平静地向人询问，像电影对白，自然语速。"
+  },
+  "sha256": "7a654e44271b6f7ed0ebecf0759c5a1507ae7746bfc7c5bdfc049f4db911af45",
+  "samples": 59520,
+  "sample_rate": 24000,
+  "duration": 2.48,
+  "elapsed": 1.6619298458099365
+}

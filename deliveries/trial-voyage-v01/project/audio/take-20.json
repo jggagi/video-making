@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "vivian",
+    "seed": 330,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "我该怎么签，才能只把孩子领回来？",
+    "instruct": "年轻母亲，三十岁，轻柔温暖的标准普通话，略带疲惫，真诚平静地向人询问，像电影对白，自然语速。"
+  },
+  "sha256": "0b22f24db4f1e3cc30b134e4bc6d915dc444e77eafd2b938a5a7cf4bf7555e96",
+  "samples": 117120,
+  "sample_rate": 24000,
+  "duration": 4.88,
+  "elapsed": 2.7879979610443115
+}

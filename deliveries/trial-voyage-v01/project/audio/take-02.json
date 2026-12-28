@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "vivian",
+    "seed": 312,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "梁工，另外那九千九百九十九艘船上，我也生了她吗？",
+    "instruct": "用轻柔的普通话，三十岁的年轻妈妈，声音低轻亲近，犹豫、好奇、心事重重，前半句略快，后半句很轻，像怕吵醒怀里的孩子。"
+  },
+  "sha256": "1ecf01399b34410f1d2d7cb4c5a3bb4a95ab1c1817837cc1be9ffabcc1f45576",
+  "samples": 147840,
+  "sample_rate": 24000,
+  "duration": 6.16,
+  "elapsed": 3.9801111221313477
+}

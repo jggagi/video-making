@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-28T03:48:54.041481Z",
+  "status": "PASS",
+  "target_duration_seconds": 120,
+  "manifest_sha256": "ebc4365f77429bdba945ea4f22b5c93c744f9e2924ca6df530bd3616ab9b5818",
+  "checks": {
+    "manifest": "PASS",
+    "schema_version": "PASS",
+    "title": "PASS",
+    "duration_seconds": "PASS",
+    "slug": "PASS",
+    "fps": "PASS",
+    "duration_frame_alignment": "PASS",
+    "duration_sample_alignment": "PASS",
+    "total_frames": "PASS",
+    "audio_mode": "PASS",
+    "audio_master": "PASS",
+    "script_path": "PASS",
+    "script_hash": "PASS",
+    "script_sha256": "5d2a6054f517e28e67a567139a7eafbc9e85cde510101fde0f380ab26a0b2a14",
+    "platforms": "PASS",
+    "output_platforms": "PASS",
+    "bilibili_manifest_dimensions": "PASS",
+    "xiaohongshu_manifest_dimensions": "PASS",
+    "creative_review": "COMPLETE",
+    "publication_package": "PASS",
+    "publication_record_consistency": "NO_CONFLICT_DETECTED",
+    "landscape_package": "PASS",
+    "visual_qc": "PASS"
+  },
+  "outputs": {
+    "bilibili": {
+      "status": "PASS",
+      "path": "B站/trial-voyage-v01-bilibili-120s-4k.mp4",
+      "sha256": "3502c5822d56a226f414d062ee9f51d63731e5d5f8f6f2e661d1fecf98d9efdc",
+      "measurements": {
+        "file_size_bytes": 338072935,
+        "video": {
+          "codec": "h264",
+          "profile": "High",
+          "field_order": "progressive",
+          "color_space": "bt709",
+          "color_primaries": "bt709",
+          "color_transfer": "bt709",
+          "color_range": "tv",
+          "bit_rate": "22270733",
+          "start_time": "0.000000",
+          "pixel_format": "yuv420p",
+          "width": 3840,
+          "height": 2160,
+          "nominal_fps": "24/1",
+          "average_fps": "24/1",
+          "counted_frames": "2880",
+          "duration_seconds": 120.0
+        },
+        "audio_stream_count": 1,
+        "audio": {
+          "codec": "aac",
+          "start_time": "0.000000",
+          "sample_rate": 48000,
+          "channels": 2,
+          "duration_seconds": 120.0
+        },
+        "container": {
+          "duration_seconds": 120.0,
+          "padding_vs_video_seconds": 0.0
+        },
+        "mp4_atoms": {
+          "atom_types": [
+            "ftyp",
+            "moov",
+            "free",
+            "mdat"
+          ],
+          "moov_offset": 32,
+          "mdat_offset": 61919,
+          "moov_before_mdat": true
+        }
+      },
+      "checks": {
+        "manifest_dimensions": "PASS",
+        "media_file": "PASS",
+        "ffprobe": "PASS",
+        "video_stream_count": "PASS",
+        "dimensions": "PASS",
+        "codec": "PASS",
+        "pixel_format": "PASS",
+        "nominal_fps": "PASS",
+        "average_fps": "PASS",
+        "counted_frames": "PASS",
+        "video_duration": "PASS",
+        "audio_stream_count": "PASS",
+        "audio_codec": "PASS",
+        "audio_sample_rate": "PASS",
+        "audio_channels": "PASS",
+        "audio_duration": "PASS",
+        "container_duration": "PASS",
+        "moov_before_mdat": "PASS",
+        "strict_decode": "PASS"
+      },
+      "failures": [],
+      "captions_sha256": "7ca3e193d51345c6a2cbe4eae2a91add1fd4c61bd72adf814ffd007a5ff19e04",
+      "aac_sha256": "1b3419fd74d35a30c31baa59cf37bae62fe67c30ac6ccfdbadd2cd58bb268170"
+    },
+    "xiaohongshu": {
+      "status": "PASS",
+      "path": "小红书/trial-voyage-v01-xiaohongshu-120s-portrait.mp4",
+      "sha256": "3de6a466a530adba426508179732d82aef9a5436fae617f31165e6c15780be12",
+      "measurements": {
+        "file_size_bytes": 298639138,
+        "video": {
+          "codec": "h264",
+          "profile": "High",
+          "field_order": "progressive",
+          "color_space": "bt709",
+          "color_primaries": "bt709",
+          "color_transfer": "bt709",
+          "color_range": "tv",
+          "bit_rate": "19641813",
+          "start_time": "0.000000",
+          "pixel_format": "yuv420p",
+          "width": 2160,
+          "height": 3840,
+          "nominal_fps": "24/1",
+          "average_fps": "24/1",
+          "counted_frames": "2880",
+          "duration_seconds": 120.0
+        },
+        "audio_stream_count": 1,
+        "audio": {
+          "codec": "aac",
+          "start_time": "0.000000",
+          "sample_rate": 48000,
+          "channels": 2,
+          "duration_seconds": 120.0
+        },
+        "container": {
+          "duration_seconds": 120.0,
+          "padding_vs_video_seconds": 0.0
+        },
+        "mp4_atoms": {
+          "atom_types": [
+            "ftyp",
+            "moov",
+            "free",
+            "mdat"
+          ],
+          "moov_offset": 32,
+          "mdat_offset": 61919,
+          "moov_before_mdat": true
+        }
+      },
+      "checks": {
+        "manifest_dimensions": "PASS",
+        "media_file": "PASS",
+        "ffprobe": "PASS",
+        "video_stream_count": "PASS",
+        "dimensions": "PASS",
+        "codec": "PASS",
+        "pixel_format": "PASS",
+        "nominal_fps": "PASS",
+        "average_fps": "PASS",
+        "counted_frames": "PASS",
+        "video_duration": "PASS",
+        "audio_stream_count": "PASS",
+        "audio_codec": "PASS",
+        "audio_sample_rate": "PASS",
+        "audio_channels": "PASS",
+        "audio_duration": "PASS",
+        "container_duration": "PASS",
+        "moov_before_mdat": "PASS",
+        "strict_decode": "PASS"
+      },
+      "failures": [],
+      "captions_sha256": "7ca3e193d51345c6a2cbe4eae2a91add1fd4c61bd72adf814ffd007a5ff19e04",
+      "aac_sha256": "1b3419fd74d35a30c31baa59cf37bae62fe67c30ac6ccfdbadd2cd58bb268170"
+    }
+  },
+  "distribution": {
+    "bilibili": {
+      "output": "bilibili",
+      "path": "B站/trial-voyage-v01-bilibili-120s-4k.mp4",
+      "sha256": "3502c5822d56a226f414d062ee9f51d63731e5d5f8f6f2e661d1fecf98d9efdc"
+    },
+    "xiaohongshu": {
+      "output": "xiaohongshu",
+      "path": "小红书/trial-voyage-v01-xiaohongshu-120s-portrait.mp4",
+      "sha256": "3de6a466a530adba426508179732d82aef9a5436fae617f31165e6c15780be12"
+    },
+    "youtube": {
+      "output": "bilibili",
+      "path": "B站/trial-voyage-v01-bilibili-120s-4k.mp4",
+      "sha256": "3502c5822d56a226f414d062ee9f51d63731e5d5f8f6f2e661d1fecf98d9efdc"
+    }
+  },
+  "visual_qc": {
+    "status": "PASS",
+    "outputs": {
+      "bilibili": {
+        "status": "PASS",
+        "report": "review/visual-qc-bilibili/report.json",
+        "media_sha256": "3502c5822d56a226f414d062ee9f51d63731e5d5f8f6f2e661d1fecf98d9efdc",
+        "decoded_frames": 2880,
+        "flagged_frames": 0,
+        "failures": []
+      },
+      "xiaohongshu": {
+        "status": "PASS",
+        "report": "review/visual-qc-xiaohongshu/report.json",
+        "media_sha256": "3de6a466a530adba426508179732d82aef9a5436fae617f31165e6c15780be12",
+        "decoded_frames": 2880,
+        "flagged_frames": 0,
+        "failures": []
+      }
+    },
+    "failures": []
+  },
+  "publication_status_conflicts": [],
+  "creative_review": {
+    "status": "COMPLETE",
+    "issues": [],
+    "spoken_characters_per_active_second": 3.455
+  },
+  "failures": [],
+  "human_review": {
+    "representative_frames": "pending",
+    "continuous_human_review": "pending",
+    "target_device_playback": "pending"
+  }
+}

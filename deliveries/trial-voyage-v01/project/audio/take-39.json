@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "uncle_fu",
+    "seed": 349,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "花生糖呢？藏哪儿了？",
+    "instruct": "一个七十多岁的男人，坐在老伴身边，声音小小的，悄悄地问老伴，说话自然，亲密，压低嗓子。"
+  },
+  "sha256": "314de3b19becf90929dd969deb83e24698f448b52057ec1fc6bf278826c94700",
+  "samples": 80640,
+  "sample_rate": 24000,
+  "duration": 3.36,
+  "elapsed": 1.9036281108856201
+}

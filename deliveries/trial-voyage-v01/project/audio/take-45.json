@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "vivian",
+    "seed": 355,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "你们说，我替女儿投了赞成票，同意试航结束就关闭本船。可我签字那天，只是去育婴室接她。",
+    "instruct": "声音很柔和，像是年轻母亲在耳边说悄悄话，情绪克制，口语化，不是新闻朗读。"
+  },
+  "sha256": "0afbc9c58ec23b04f28c8fc61c71779ef2055fdd4fdc31e78e1511bb61beabd5",
+  "samples": 272640,
+  "sample_rate": 24000,
+  "duration": 11.36,
+  "elapsed": 6.412448167800903
+}

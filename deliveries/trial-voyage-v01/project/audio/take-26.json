@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "uncle_fu",
+    "seed": 336,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "你年轻那会儿，不是说活到七十就够了吗？",
+    "instruct": "老爷爷的声音，有点苍老，普通话，开着玩笑，偷偷地在笑，温柔地问自己的老伴。"
+  },
+  "sha256": "067fb5c3c2dbd4364b4499d6991c67077995e5f0f31fbc8c4c83682374c9aebb",
+  "samples": 130560,
+  "sample_rate": 24000,
+  "duration": 5.44,
+  "elapsed": 3.0935370922088623
+}

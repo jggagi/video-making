@@ -1,0 +1,70 @@
+{
+  "id": "trial-voyage-v01",
+  "title": "试航",
+  "release_tag": "film-trial-voyage-v01-4353c788732a",
+  "historical": false,
+  "duration_seconds": 120,
+  "project_path": "deliveries/trial-voyage-v01/project",
+  "delivery_directory": "deliveries/trial-voyage-v01",
+  "final_output_paths": {
+    "B站": "deliveries/trial-voyage-v01/B站/trial-voyage-v01-bilibili-120s-4k.mp4",
+    "小红书": "deliveries/trial-voyage-v01/小红书/trial-voyage-v01-xiaohongshu-120s-portrait.mp4"
+  },
+  "final_output_dimensions": {
+    "B站": [
+      3840,
+      2160
+    ],
+    "小红书": [
+      2160,
+      3840
+    ]
+  },
+  "assets": [
+    {
+      "path": "deliveries/trial-voyage-v01/B站/trial-voyage-v01-bilibili-120s-4k.mp4",
+      "name": "trial-voyage-v01--deliveries--trial-voyage-v01--B---trial-voyage-v01-bilibili-120s-4k--3502c5822d56.mp4",
+      "bytes": 338072935,
+      "sha256": "3502c5822d56a226f414d062ee9f51d63731e5d5f8f6f2e661d1fecf98d9efdc",
+      "kind": "video",
+      "platform": "B站",
+      "measurements": {
+        "width": 3840,
+        "height": 2160,
+        "fps": "24/1",
+        "frames": "2880",
+        "video_duration_seconds": 120.0,
+        "container_duration_seconds": 120.0
+      },
+      "download_url": "https://github.com/jggagi/video-making/releases/download/film-trial-voyage-v01-4353c788732a/trial-voyage-v01--deliveries--trial-voyage-v01--B---trial-voyage-v01-bilibili-120s-4k--3502c5822d56.mp4"
+    },
+    {
+      "path": "deliveries/trial-voyage-v01/trial-voyage-v01-project.zip",
+      "name": "trial-voyage-v01--deliveries--trial-voyage-v01--trial-voyage-v01-project--af60c8342ed0.zip",
+      "bytes": 51420138,
+      "sha256": "af60c8342ed0bcf41d7af9c13eb41aea0252d0aff785ae508cc7d4081bbaa562",
+      "kind": "project",
+      "platform": "工程",
+      "measurements": {},
+      "download_url": "https://github.com/jggagi/video-making/releases/download/film-trial-voyage-v01-4353c788732a/trial-voyage-v01--deliveries--trial-voyage-v01--trial-voyage-v01-project--af60c8342ed0.zip"
+    },
+    {
+      "path": "deliveries/trial-voyage-v01/小红书/trial-voyage-v01-xiaohongshu-120s-portrait.mp4",
+      "name": "trial-voyage-v01--deliveries--trial-voyage-v01-----trial-voyage-v01-xiaohongshu-120s-portrait--3de6a466a530.mp4",
+      "bytes": 298639138,
+      "sha256": "3de6a466a530adba426508179732d82aef9a5436fae617f31165e6c15780be12",
+      "kind": "video",
+      "platform": "小红书",
+      "measurements": {
+        "width": 2160,
+        "height": 3840,
+        "fps": "24/1",
+        "frames": "2880",
+        "video_duration_seconds": 120.0,
+        "container_duration_seconds": 120.0
+      },
+      "download_url": "https://github.com/jggagi/video-making/releases/download/film-trial-voyage-v01-4353c788732a/trial-voyage-v01--deliveries--trial-voyage-v01-----trial-voyage-v01-xiaohongshu-120s-portrait--3de6a466a530.mp4"
+    }
+  ],
+  "generated_by": "scripts/build-archive-catalog.py"
+}

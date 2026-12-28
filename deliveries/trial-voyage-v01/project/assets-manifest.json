@@ -1,0 +1,448 @@
+{
+  "reuse": "两种构图共用，全片只编码一次 AAC。离线语音 revision 为项目配置值。",
+  "assets": [
+    {
+      "id": "take-01",
+      "path": "project/audio/take-01.wav",
+      "sha256": "8f5d8abe1fe0798e11578ccda4c81573f678a9c8eba6593271b19948369130fb",
+      "bytes": 276524,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "serena",
+        "seed": 311,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "那时候我哪晓得，八十九了还这么好玩，哈哈哈哈。",
+        "instruct": "一位年纪很大的老太太，嗓音苍老微哑，亲切而随意，带着浓浓的笑意跟老伴闲聊，最后没忍住笑了起来。"
+      },
+      "sample_rate": 24000,
+      "samples": 138240
+    },
+    {
+      "id": "take-02",
+      "path": "project/audio/take-02.wav",
+      "sha256": "1ecf01399b34410f1d2d7cb4c5a3bb4a95ab1c1817837cc1be9ffabcc1f45576",
+      "bytes": 295724,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "vivian",
+        "seed": 312,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "梁工，另外那九千九百九十九艘船上，我也生了她吗？",
+        "instruct": "用轻柔的普通话，三十岁的年轻妈妈，声音低轻亲近，犹豫、好奇、心事重重，前半句略快，后半句很轻，像怕吵醒怀里的孩子。"
+      },
+      "sample_rate": 24000,
+      "samples": 147840
+    },
+    {
+      "id": "take-07",
+      "path": "project/audio/take-07.wav",
+      "sha256": "44c4693b255f0deeb1b9d1e76043db58da5852682e9e157c5d74a346fee5efe1",
+      "bytes": 564524,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "serena",
+        "seed": 317,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "那个时候我哪晓得，八十九了还这么好玩儿，哈哈哈哈，哈哈哈哈！好嘛。",
+        "instruct": "苍老，年迈，年老的奶奶，气息微弱，嗓音苍老颤抖。语气轻快，带着温柔的笑意，和老头子聊天，说完了忍不住一直乐呵呵地笑。"
+      },
+      "sample_rate": 24000,
+      "samples": 282240
+    },
+    {
+      "id": "take-09",
+      "path": "project/audio/take-09.wav",
+      "sha256": "1e3d3c24ae4cd7e9401927216129df96a4322f77ae39485372c2c8021178c426",
+      "bytes": 249644,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "ryan",
+        "seed": 319,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "等了两百年，地球终于回信了。",
+        "instruct": "普通话。三十五岁成熟男性，温润，放松，略低声，在讲一件亲身经历的往事。句间停顿短，语气平静、自然，吐字清晰，中等语速，没有播音腔。"
+      },
+      "sample_rate": 24000,
+      "samples": 124800
+    },
+    {
+      "id": "take-10",
+      "path": "project/audio/take-10.wav",
+      "sha256": "7a654e44271b6f7ed0ebecf0759c5a1507ae7746bfc7c5bdfc049f4db911af45",
+      "bytes": 119084,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "vivian",
+        "seed": 320,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "王荔后来过得好吗？",
+        "instruct": "年轻母亲，三十岁，轻柔温暖的标准普通话，略带疲惫，真诚平静地向人询问，像电影对白，自然语速。"
+      },
+      "sample_rate": 24000,
+      "samples": 59520
+    },
+    {
+      "id": "take-11",
+      "path": "project/audio/take-11.wav",
+      "sha256": "a29384fe70d8f29a7121a15af46da3030bfecca25aab6e65daadca2725b1806a",
+      "bytes": 291884,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "ryan",
+        "seed": 321,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "周青愣住了。王荔已经去世一百零七年了。",
+        "instruct": "普通话。三十五岁成熟男性，温润，放松，略低声，在讲一件亲身经历的往事。句间停顿短，语气平静、自然，吐字清晰，中等语速，没有播音腔。"
+      },
+      "sample_rate": 24000,
+      "samples": 145920
+    },
+    {
+      "id": "take-16",
+      "path": "project/audio/take-16.wav",
+      "sha256": "1ee3d9a3134d0339d31829fa335daece446a2df153809ef78e6805751499f1e2",
+      "bytes": 230444,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "ryan",
+        "seed": 326,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "离开地球后出生的二百三十七万人，都在上面。",
+        "instruct": "普通话。三十五岁成熟男性，温润，放松，略低声，在讲一件亲身经历的往事。句间停顿短，语气平静、自然，吐字清晰，中等语速，没有播音腔。"
+      },
+      "sample_rate": 24000,
+      "samples": 115200
+    },
+    {
+      "id": "take-17",
+      "path": "project/audio/take-17.wav",
+      "sha256": "4ca50dee685ec1ac494470c96f95b667cb2d533ca9afa2bdf11ba820ce3a03c9",
+      "bytes": 195884,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "ryan",
+        "seed": 327,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "头一个就是王荔。她母亲王秀，还附了一封信。",
+        "instruct": "普通话。三十五岁成熟男性，温润，放松，略低声，在讲一件亲身经历的往事。句间停顿短，语气平静、自然，吐字清晰，中等语速，没有播音腔。"
+      },
+      "sample_rate": 24000,
+      "samples": 97920
+    },
+    {
+      "id": "take-20",
+      "path": "project/audio/take-20.wav",
+      "sha256": "0b22f24db4f1e3cc30b134e4bc6d915dc444e77eafd2b938a5a7cf4bf7555e96",
+      "bytes": 234284,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "vivian",
+        "seed": 330,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "我该怎么签，才能只把孩子领回来？",
+        "instruct": "年轻母亲，三十岁，轻柔温暖的标准普通话，略带疲惫，真诚平静地向人询问，像电影对白，自然语速。"
+      },
+      "sample_rate": 24000,
+      "samples": 117120
+    },
+    {
+      "id": "take-26",
+      "path": "project/audio/take-26.wav",
+      "sha256": "067fb5c3c2dbd4364b4499d6991c67077995e5f0f31fbc8c4c83682374c9aebb",
+      "bytes": 261164,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "uncle_fu",
+        "seed": 336,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "你年轻那会儿，不是说活到七十就够了吗？",
+        "instruct": "老爷爷的声音，有点苍老，普通话，开着玩笑，偷偷地在笑，温柔地问自己的老伴。"
+      },
+      "sample_rate": 24000,
+      "samples": 130560
+    },
+    {
+      "id": "take-29",
+      "path": "project/audio/take-29.wav",
+      "sha256": "59a6e7ce3df1e2988a200f6ec31978543ce6436a617dd86be5947dcecbf2fcc6",
+      "bytes": 307244,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "ryan",
+        "seed": 339,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "三个月前，计算机把她和同伴们，送上了一万艘模拟飞船。",
+        "instruct": "普通话。三十五岁成熟男性，温润，放松，略低声，在讲一件亲身经历的往事。句间停顿短，语气平静、自然，吐字清晰，中等语速，没有播音腔。"
+      },
+      "sample_rate": 24000,
+      "samples": 153600
+    },
+    {
+      "id": "take-30",
+      "path": "project/audio/take-30.wav",
+      "sha256": "2b765e1f9dcf8a3c6f104ef8dc07ac57e10a19e103139e7a2461a10eaebe33ca",
+      "bytes": 207404,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "ryan",
+        "seed": 340,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "四十一号过了两百年，赢得了这次试航。",
+        "instruct": "普通话。三十五岁成熟男性，温润，放松，略低声，在讲一件亲身经历的往事。句间停顿短，语气平静、自然，吐字清晰，中等语速，没有播音腔。"
+      },
+      "sample_rate": 24000,
+      "samples": 103680
+    },
+    {
+      "id": "take-31",
+      "path": "project/audio/take-31.wav",
+      "sha256": "45f286d2deba597f0becfe8715f67245dac0eaab7c2dd6e8d8e6539d8ba26730",
+      "bytes": 195884,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "ryan",
+        "seed": 341,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "地球上，第一艘星际飞船，才刚选定图纸。",
+        "instruct": "普通话。三十五岁成熟男性，温润，放松，略低声，在讲一件亲身经历的往事。句间停顿短，语气平静、自然，吐字清晰，中等语速，没有播音腔。"
+      },
+      "sample_rate": 24000,
+      "samples": 97920
+    },
+    {
+      "id": "take-34",
+      "path": "project/audio/take-34.wav",
+      "sha256": "3ef88ae2246bbb402ff3d01d6739f168c66e0f7bbcb8a6d25701db0922a0ee71",
+      "bytes": 526124,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "ryan",
+        "seed": 344,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "昨晚才寄的名单，九个小时就有了回音。可从这儿到地球，光都得走十六年。",
+        "instruct": "用自然流畅的普通话，平静地给朋友讲一个故事。放松、低声、温暖的男声。连贯、清楚，语速中等偏快。"
+      },
+      "sample_rate": 24000,
+      "samples": 263040
+    },
+    {
+      "id": "take-35",
+      "path": "project/audio/take-35.wav",
+      "sha256": "917e983d7ee60b2935f98ef951341c3a7ef032889b0595279a0294dceff0bae6",
+      "bytes": 345644,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "ryan",
+        "seed": 345,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "四十一号殖民地寄出了三份附件。发动机图纸、建城手册，还有一张名单。",
+        "instruct": "用自然流畅的普通话，平静地给朋友讲一个故事。放松、低声、温暖的男声。连贯、清楚，语速中等偏快。"
+      },
+      "sample_rate": 24000,
+      "samples": 172800
+    },
+    {
+      "id": "take-37",
+      "path": "project/audio/take-37.wav",
+      "sha256": "176914a789ccc6be75f657857712c44d3ff9c75355d4b24f169e2f037bf3af80",
+      "bytes": 364844,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "ryan",
+        "seed": 347,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "周青查得到她哪年结婚，哪年退休。可她过得好不好，哪一栏也没写。",
+        "instruct": "用自然流畅的普通话，平静地给朋友讲一个故事。放松、低声、温暖的男声。连贯、清楚，语速中等偏快。"
+      },
+      "sample_rate": 24000,
+      "samples": 182400
+    },
+    {
+      "id": "take-38",
+      "path": "project/audio/take-38.wav",
+      "sha256": "6e2111d8be5e76c2f03383969e56cb793b8880a9e5b5f756254a58f4879bf134",
+      "bytes": 199724,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "ryan",
+        "seed": 348,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "有一段采访，记者忘了关录音机。",
+        "instruct": "用自然流畅的普通话，平静地给朋友讲一个故事。放松、低声、温暖的男声。连贯、清楚，语速中等偏快。"
+      },
+      "sample_rate": 24000,
+      "samples": 99840
+    },
+    {
+      "id": "take-39",
+      "path": "project/audio/take-39.wav",
+      "sha256": "314de3b19becf90929dd969deb83e24698f448b52057ec1fc6bf278826c94700",
+      "bytes": 161324,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "uncle_fu",
+        "seed": 349,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "花生糖呢？藏哪儿了？",
+        "instruct": "一个七十多岁的男人，坐在老伴身边，声音小小的，悄悄地问老伴，说话自然，亲密，压低嗓子。"
+      },
+      "sample_rate": 24000,
+      "samples": 80640
+    },
+    {
+      "id": "take-40",
+      "path": "project/audio/take-40.wav",
+      "sha256": "cf95556626b603201e20b2152ac7aa1cc389e6385a73508961a090490a8a2645",
+      "bytes": 238124,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "serena",
+        "seed": 350,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "在你屁股底下呀。呵呵呵。",
+        "instruct": "温柔的老奶奶，苍老沙哑，随意地跟自己老伴小声开玩笑，非常平静自然，声音低沉，语速偏快。"
+      },
+      "sample_rate": 24000,
+      "samples": 119040
+    },
+    {
+      "id": "take-43",
+      "path": "project/audio/take-43.wav",
+      "sha256": "4fcc5ebd491829a04b4bcafa3fb55c41be3f9567b61e33c542d7b41061790fa3",
+      "bytes": 322604,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "ryan",
+        "seed": 353,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "交付以后，三份附件会留下。那一万个世界，都将被清除。",
+        "instruct": "用自然流畅的普通话，平静地给朋友讲一个故事。放松、低声、温暖的男声。连贯、清楚，语速中等偏快。"
+      },
+      "sample_rate": 24000,
+      "samples": 161280
+    },
+    {
+      "id": "take-44",
+      "path": "project/audio/take-44.wav",
+      "sha256": "fb27b4e6b812b104010204ab70381b3ffc245cfbd2b3470cd8cf8f5cf3338d34",
+      "bytes": 180524,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "ryan",
+        "seed": 354,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "收到录音的，是王荔的母亲王秀。",
+        "instruct": "用自然流畅的普通话，平静地给朋友讲一个故事。放松、低声、温暖的男声。连贯、清楚，语速中等偏快。"
+      },
+      "sample_rate": 24000,
+      "samples": 90240
+    },
+    {
+      "id": "take-45",
+      "path": "project/audio/take-45.wav",
+      "sha256": "0afbc9c58ec23b04f28c8fc61c71779ef2055fdd4fdc31e78e1511bb61beabd5",
+      "bytes": 545324,
+      "settings": {
+        "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+        "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+        "voice": "vivian",
+        "seed": 355,
+        "temperature": 0.58,
+        "language": "chinese",
+        "text": "你们说，我替女儿投了赞成票，同意试航结束就关闭本船。可我签字那天，只是去育婴室接她。",
+        "instruct": "声音很柔和，像是年轻母亲在耳边说悄悄话，情绪克制，口语化，不是新闻朗读。"
+      },
+      "sample_rate": 24000,
+      "samples": 272640
+    },
+    {
+      "id": "memories",
+      "path": "project/memories.png",
+      "sha256": "1da17e4105183f63691892da21a362bc2af3eb1a3911858ecc499747b72fdd09",
+      "bytes": 3313868,
+      "model": "ImageGen",
+      "prompt_file": "project/prompts.json",
+      "prompt_key": "memories",
+      "background": "opaque",
+      "seed": null
+    },
+    {
+      "id": "master",
+      "path": "project/public/audio/master.wav",
+      "sha256": "2a386f832b1760bbae2138f5c19c49c6465ff4a7f9b37b7484b915a480529931",
+      "bytes": 23040044,
+      "source": "project/audioedit.py"
+    },
+    {
+      "id": "shared",
+      "path": "project/public/audio/shared.m4a",
+      "sha256": "f45c454297d7ef9da5d1444b04bca66c30dd2490242bb6a1ecd48698af4a9234",
+      "bytes": 3973867,
+      "source": "master.wav → FFmpeg AAC 256k"
+    },
+    {
+      "id": "sets",
+      "path": "project/sets.png",
+      "sha256": "e7efede94b8fbe8d04eef1761f5876d0fca7e08aaf5140e4980fd4b6d3b86ad5",
+      "bytes": 2919442,
+      "model": "ImageGen",
+      "prompt_file": "project/prompts.json",
+      "prompt_key": "sets",
+      "background": "opaque",
+      "seed": null
+    },
+    {
+      "id": "town",
+      "path": "project/town.png",
+      "sha256": "3f1f43d6b9d4b3d62c6d66a5d7bef8f3198ea92f6e0738b074e2aa68c2e14dd7",
+      "bytes": 3223948,
+      "model": "ImageGen",
+      "prompt_file": "project/prompts.json",
+      "prompt_key": "town",
+      "background": "opaque",
+      "seed": null
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "serena",
+    "seed": 350,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "在你屁股底下呀。呵呵呵。",
+    "instruct": "温柔的老奶奶，苍老沙哑，随意地跟自己老伴小声开玩笑，非常平静自然，声音低沉，语速偏快。"
+  },
+  "sha256": "cf95556626b603201e20b2152ac7aa1cc389e6385a73508961a090490a8a2645",
+  "samples": 119040,
+  "sample_rate": 24000,
+  "duration": 4.96,
+  "elapsed": 2.8131091594696045
+}

@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "ryan",
+    "seed": 348,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "有一段采访，记者忘了关录音机。",
+    "instruct": "用自然流畅的普通话，平静地给朋友讲一个故事。放松、低声、温暖的男声。连贯、清楚，语速中等偏快。"
+  },
+  "sha256": "6e2111d8be5e76c2f03383969e56cb793b8880a9e5b5f756254a58f4879bf134",
+  "samples": 99840,
+  "sample_rate": 24000,
+  "duration": 4.16,
+  "elapsed": 2.4655697345733643
+}

@@ -41,3 +41,4 @@
 - [替身社交：倒悬在阳光下的影子](si-ep19-proxy-romance/README.md)：5 个视频/工程资产。
 - [凌晨三点的雨](si-ep20-rain-at-three/README.md)：2 个视频/工程资产。
 - [凌晨三点的雨 · Ryan 版](si-ep20-rain-at-three-v02-ryan/README.md)：1 个视频/工程资产。
+- [试航](trial-voyage-v01/README.md)：3 个视频/工程资产。

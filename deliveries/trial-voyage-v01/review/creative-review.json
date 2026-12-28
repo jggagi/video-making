@@ -1,0 +1,26 @@
+{
+  "video_sha256": "3de6a466a530adba426508179732d82aef9a5436fae617f31165e6c15780be12",
+  "cover_sha256": "543811274ed1550385d22e7d2c5bbe8dedbc3103b5c41e945d36f26a745ed419",
+  "opening": {
+    "decision": "reviewed",
+    "evidence": "雪城窗灯和来信提示音相接。前三秒先听见两百年，再看信纸上的问句。片名沿用封面用字，隐去收信人的身份。"
+  },
+  "thumbnail": {
+    "decision": "reviewed",
+    "evidence": "按 160 和 360 像素宽查看横竖封面。耳机和大字清晰，横版 160 像素宽时副题细小，英文仅作装饰。竖版三比四底句需在发布预览防裁切。"
+  },
+  "narration": {
+    "decision": "reviewed",
+    "evidence": "按成片分段原速试听，22 至 38 秒的附件和人数对应分段字幕。84 秒后留笑声，112 秒后听清船数和最后一问。按 49 条字幕去标点与空格，时长取剪后口播片段的样本数，含句内停顿，排除独立笑声与段间空白。",
+    "spoken_characters": 378,
+    "active_seconds": 109.398375
+  },
+  "memory": {
+    "decision": "reviewed",
+    "evidence": "创作预期是观众记住耳罩从耳边落到腹前，母亲在给孩子听她自己的笑声。转折从 84 秒开始，旁白稍后说出身份。真人观看效果待确认。"
+  },
+  "series": {
+    "decision": "not_applicable",
+    "evidence": "独立故事，首个正片版本。没有同系列前作，早期结尾样片仅用来对照耳机动作。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "platform": "B站",
+  "publication_mode": "manual_handoff",
+  "status": "READY_FOR_MANUAL_PUBLICATION",
+  "planned_publisher": "user",
+  "video_path": "B站/trial-voyage-v01-bilibili-120s-4k.mp4",
+  "video_sha256": "3502c5822d56a226f414d062ee9f51d63731e5d5f8f6f2e661d1fecf98d9efdc",
+  "video_size_bytes": 338072935,
+  "duration_seconds": 120,
+  "copy_file": "B站/publication-copy.md",
+  "copy_sha256": "e14b0740f3a6605236428919464c87910cebc100b12e07835e816471ba9c2a25",
+  "title": "试航",
+  "title_original": "试航",
+  "short_title_draft": "《试航》｜两百年后，地球回信了",
+  "body_draft": "信里只问了一句话。\n\n“王荔后来过得好吗？”\n\n周青翻遍了登记簿。哪年结婚，哪年退休，都有。偏偏没有这一栏。",
+  "cover_path": "B站/cover.png",
+  "cover_sha256": "c9a37e309c8e06e2452edc6d8a8e66f316e2322275dcca159a9615a749a93d51",
+  "cover_raw_source_path": null,
+  "cover_raw_source_sha256": null,
+  "cover_source_frame": null,
+  "cover_crop_path": null,
+  "cover_crop_xywh": null,
+  "draft_topics": [
+    "科幻短片",
+    "原创动画",
+    "试航",
+    "余问QStory"
+  ],
+  "draft_content_declaration": "原创科幻故事，使用 AI 辅助绘制场景和离线合成中文配音。角色动作与拟音由程序制作，无配乐。",
+  "prepared": true,
+  "qa": {
+    "local_media_integrity": "PASS",
+    "cover_layout": "MODEL_REVIEWED",
+    "human_visual_review": "NOT_REVIEWED",
+    "human_audio_review": "NOT_REVIEWED"
+  },
+  "account_access": "none",
+  "destinations": [
+    "bilibili",
+    "youtube"
+  ],
+  "cover_origin": "project/scene.js · poster()，按画幅重新排版，没有裁切源帧"
+}

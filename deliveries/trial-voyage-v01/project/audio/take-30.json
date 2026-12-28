@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "voice": "ryan",
+    "seed": 340,
+    "temperature": 0.58,
+    "language": "chinese",
+    "text": "四十一号过了两百年，赢得了这次试航。",
+    "instruct": "普通话。三十五岁成熟男性，温润，放松，略低声，在讲一件亲身经历的往事。句间停顿短，语气平静、自然，吐字清晰，中等语速，没有播音腔。"
+  },
+  "sha256": "2b765e1f9dcf8a3c6f104ef8dc07ac57e10a19e103139e7a2461a10eaebe33ca",
+  "samples": 103680,
+  "sample_rate": 24000,
+  "duration": 4.32,
+  "elapsed": 2.503406047821045
+}

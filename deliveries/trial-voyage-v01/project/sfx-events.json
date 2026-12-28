@@ -1,0 +1,392 @@
+[
+  {
+    "frame": 1,
+    "sample": 2000,
+    "kind": "shovel",
+    "duration": 0.61
+  },
+  {
+    "frame": 41,
+    "sample": 82000,
+    "kind": "shovel",
+    "duration": 0.55
+  },
+  {
+    "frame": 111,
+    "sample": 222000,
+    "kind": "bell",
+    "duration": 1.13
+  },
+  {
+    "frame": 180,
+    "sample": 360000,
+    "kind": "cloth",
+    "duration": 0.6
+  },
+  {
+    "frame": 276,
+    "sample": 552000,
+    "kind": "tick",
+    "duration": 0.2
+  },
+  {
+    "frame": 403,
+    "sample": 806000,
+    "kind": "soft",
+    "duration": 0.54
+  },
+  {
+    "frame": 597,
+    "sample": 1194000,
+    "kind": "paper",
+    "duration": 0.56
+  },
+  {
+    "frame": 653,
+    "sample": 1306000,
+    "kind": "paper",
+    "duration": 0.41
+  },
+  {
+    "frame": 694,
+    "sample": 1388000,
+    "kind": "paper",
+    "duration": 0.55
+  },
+  {
+    "frame": 816,
+    "sample": 1632000,
+    "kind": "paper",
+    "duration": 0.45
+  },
+  {
+    "frame": 923,
+    "sample": 1846000,
+    "kind": "paper",
+    "duration": 0.45
+  },
+  {
+    "frame": 1039,
+    "sample": 2078000,
+    "kind": "cloth",
+    "duration": 0.41
+  },
+  {
+    "frame": 1181,
+    "sample": 2362000,
+    "kind": "paper",
+    "duration": 0.77
+  },
+  {
+    "frame": 1287,
+    "sample": 2574000,
+    "kind": "tick",
+    "duration": 0.14
+  },
+  {
+    "frame": 1337,
+    "sample": 2674000,
+    "kind": "tick",
+    "duration": 0.18
+  },
+  {
+    "frame": 1367,
+    "sample": 2734000,
+    "kind": "tick",
+    "duration": 0.22
+  },
+  {
+    "frame": 1472,
+    "sample": 2944000,
+    "kind": "cloth",
+    "duration": 0.55
+  },
+  {
+    "frame": 1576,
+    "sample": 3152000,
+    "kind": "tick",
+    "duration": 0.14
+  },
+  {
+    "frame": 1580,
+    "sample": 3160000,
+    "kind": "tick",
+    "duration": 0.21
+  },
+  {
+    "frame": 1663,
+    "sample": 3326000,
+    "kind": "paper",
+    "duration": 0.43
+  },
+  {
+    "frame": 1741,
+    "sample": 3482000,
+    "kind": "paper",
+    "duration": 0.56
+  },
+  {
+    "frame": 1748,
+    "sample": 3496000,
+    "kind": "paper",
+    "duration": 0.26
+  },
+  {
+    "frame": 2047,
+    "sample": 4094000,
+    "kind": "cloth",
+    "duration": 0.27
+  },
+  {
+    "frame": 2055,
+    "sample": 4110000,
+    "kind": "tick",
+    "duration": 0.1
+  },
+  {
+    "frame": 2064,
+    "sample": 4128000,
+    "kind": "cloth",
+    "duration": 0.55
+  },
+  {
+    "frame": 2080,
+    "sample": 4160000,
+    "kind": "cloth",
+    "duration": 0.28
+  },
+  {
+    "frame": 2091,
+    "sample": 4182000,
+    "kind": "soft",
+    "duration": 0.5
+  },
+  {
+    "frame": 2189,
+    "sample": 4378000,
+    "kind": "soft",
+    "duration": 0.56
+  },
+  {
+    "frame": 2553,
+    "sample": 5106000,
+    "kind": "paper",
+    "duration": 0.57
+  },
+  {
+    "frame": 2641,
+    "sample": 5282000,
+    "kind": "tick",
+    "duration": 0.2
+  },
+  {
+    "frame": 2731,
+    "sample": 5462000,
+    "kind": "cloth",
+    "duration": 0.7
+  },
+  {
+    "frame": 1587,
+    "sample": 3174000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1601,
+    "sample": 3202000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1615,
+    "sample": 3230000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1629,
+    "sample": 3258000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1643,
+    "sample": 3286000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1656,
+    "sample": 3312000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1670,
+    "sample": 3340000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1684,
+    "sample": 3368000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1698,
+    "sample": 3396000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1712,
+    "sample": 3424000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1726,
+    "sample": 3452000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1740,
+    "sample": 3480000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1754,
+    "sample": 3508000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1767,
+    "sample": 3534000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1781,
+    "sample": 3562000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1795,
+    "sample": 3590000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1809,
+    "sample": 3618000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1823,
+    "sample": 3646000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1837,
+    "sample": 3674000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1851,
+    "sample": 3702000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1865,
+    "sample": 3730000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1878,
+    "sample": 3756000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1892,
+    "sample": 3784000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1906,
+    "sample": 3812000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1920,
+    "sample": 3840000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1934,
+    "sample": 3868000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1948,
+    "sample": 3896000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1962,
+    "sample": 3924000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1976,
+    "sample": 3952000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 1989,
+    "sample": 3978000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 2003,
+    "sample": 4006000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 2017,
+    "sample": 4034000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 2031,
+    "sample": 4062000,
+    "kind": "tick",
+    "duration": 0.09
+  },
+  {
+    "frame": 2045,
+    "sample": 4090000,
+    "kind": "tick",
+    "duration": 0.09
+  }
+]

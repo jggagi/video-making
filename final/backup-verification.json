@@ -1,17 +1,16 @@
 {
   "schema_version": 1,
   "status": "COMPLETE",
-  "verified_at_utc": "2026-12-27T10:41:39.377812+00:00",
+  "verified_at_utc": "2026-12-28T04:10:19.754049+00:00",
   "repository": "jggagi/video-making",
-  "source_commit": "44feb9e9a53ad9d98956f52b8624a6546741357c",
+  "source_commit": "1f8b9b4c8b4ff4d4a6e32d07db6b76d1df8fb005",
   "catalog_path": "final/backup-catalog.json",
-  "catalog_sha256": "d27cf13defa6ef77a28a672605d189671328386d91158152bfd32fa7f4186341",
-  "upload_receipt_sha256": "5a20a73b12e265b3a65429ea202543ecf0e5b2cba925900035f9257407ff0318",
-  "upload_receipt_scope": "si-ep20-rain-at-three-v02-ryan",
-  "verification_method": "Fresh GitHub published Release API inventory and local hashes. Compared every listed size, SHA-256 and URL. EP20 Ryan edition uploads only.",
-  "verified_releases": 37,
-  "verified_files": 66,
-  "verified_bytes": 10069287323,
+  "catalog_sha256": "e78fba7f58865de75b41c0864051c70ee2a6a97c57d9c21f25b716014853b2f6",
+  "upload_receipt_sha256": "346b6538c2a21b373aedd75ad70366d57862ab499cd10842257b7f9449f0363a",
+  "verification_method": "Fresh published GitHub Release API inventory plus all local final file hashes; every remote size, SHA-256 digest and URL matched the current catalog.",
+  "verified_releases": 38,
+  "verified_files": 68,
+  "verified_bytes": 10705999396,
   "works": [
     {
       "id": "lanting",
@@ -1042,17 +1041,47 @@
           "local_and_remote_match": true
         }
       ]
+    },
+    {
+      "id": "trial-voyage-v01",
+      "title": "Final 成片备份 · 试航",
+      "release_tag": "final-trial-voyage-v01-4353c788732a",
+      "release_url": "https://github.com/jggagi/video-making/releases/tag/final-trial-voyage-v01-4353c788732a",
+      "release_target": "1f8b9b4c8b4ff4d4a6e32d07db6b76d1df8fb005",
+      "release_draft": false,
+      "assets": [
+        {
+          "path": "final/trial-voyage-v01/B站/trial-voyage-v01-bilibili-120s-4k.mp4",
+          "name": "final--trial-voyage-v01--deliveries--trial-voyage-v01--B---trial-voyage-v01-bilibili-120s-4k--3502c5822d56.mp4",
+          "bytes": 338072935,
+          "sha256": "3502c5822d56a226f414d062ee9f51d63731e5d5f8f6f2e661d1fecf98d9efdc",
+          "github_digest": "sha256:3502c5822d56a226f414d062ee9f51d63731e5d5f8f6f2e661d1fecf98d9efdc",
+          "github_asset_id": 956067272,
+          "download_url": "https://github.com/jggagi/video-making/releases/download/final-trial-voyage-v01-4353c788732a/final--trial-voyage-v01--deliveries--trial-voyage-v01--B---trial-voyage-v01-bilibili-120s-4k--3502c5822d56.mp4",
+          "local_and_remote_match": true
+        },
+        {
+          "path": "final/trial-voyage-v01/小红书/trial-voyage-v01-xiaohongshu-120s-portrait.mp4",
+          "name": "final--trial-voyage-v01--deliveries--trial-voyage-v01-----trial-voyage-v01-xiaohongshu-120s-portrait--3de6a466a530.mp4",
+          "bytes": 298639138,
+          "sha256": "3de6a466a530adba426508179732d82aef9a5436fae617f31165e6c15780be12",
+          "github_digest": "sha256:3de6a466a530adba426508179732d82aef9a5436fae617f31165e6c15780be12",
+          "github_asset_id": 956117543,
+          "download_url": "https://github.com/jggagi/video-making/releases/download/final-trial-voyage-v01-4353c788732a/final--trial-voyage-v01--deliveries--trial-voyage-v01-----trial-voyage-v01-xiaohongshu-120s-portrait--3de6a466a530.mp4",
+          "local_and_remote_match": true
+        }
+      ]
     }
   ],
   "restore_probe": {
     "status": "PASS",
-    "scope": "Restored only the EP20 Ryan portrait final into an isolated directory and verified repeat download was skipped.",
-    "work_id": "si-ep20-rain-at-three-v02-ryan",
-    "report_path": "deliveries/si-ep20-rain-at-three-v02-ryan/review/final-restore-probe.json",
-    "report_sha256": "7d32bcd78a0f9dd489f9fe3a1f28875b7919e574c23fdaff6da879d900ad0b6f",
-    "sha256": "12fecbf7d8eff3375ebb36bc98d7946876cad1082cdd79dcdf6536b96eff0196",
-    "bytes": 320190462,
+    "scope": "仅抽测《试航》竖版。使用隔离目录和单资产清单从公开的 final Release 下载，验证相对路径、字节数与 SHA-256，再次运行恢复器时跳过匹配项。",
+    "work_id": "trial-voyage-v01",
+    "sha256": "3de6a466a530adba426508179732d82aef9a5436fae617f31165e6c15780be12",
+    "bytes": 298639138,
     "second_run_skipped_matching_file": true,
-    "repeat_preserved_file_identity": true
+    "repeat_preserved_file_identity": true,
+    "report_path": "deliveries/trial-voyage-v01/review/final-restore-probe.json",
+    "report_sha256": "110fdbeada2f9554836c4a296dd546fa72b8cdaec04f528deb9acb53dcca06e0"
   }
 }
